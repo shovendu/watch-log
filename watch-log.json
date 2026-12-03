@@ -529,6 +529,17 @@
       "rating": null,
       "durationMinutes": null,
       "note": "বেশ ভালো লেগেছে; different genre, ব্যতিক্রমী — অন্যকে suggest করার মতো"
+    },
+    {
+      "dateWatched": "2026-12-01",
+      "title": "Troy",
+      "type": "Movie",
+      "season": null,
+      "episode": null,
+      "status": "Finished",
+      "rating": null,
+      "durationMinutes": null,
+      "note": null
     }
   ]
 }
