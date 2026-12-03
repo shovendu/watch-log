@@ -404,7 +404,7 @@
       "type": "Series",
       "season": 3,
       "episode": 1,
-      "status": "Watching",
+      "status": "Finished",
       "rating": null,
       "durationMinutes": null,
       "note": null
@@ -415,7 +415,7 @@
       "type": "Series",
       "season": 3,
       "episode": 2,
-      "status": "Watching",
+      "status": "Finished",
       "rating": null,
       "durationMinutes": null,
       "note": null
@@ -426,7 +426,7 @@
       "type": "Series",
       "season": 3,
       "episode": 3,
-      "status": "Watching",
+      "status": "Finished",
       "rating": null,
       "durationMinutes": null,
       "note": null
@@ -437,7 +437,7 @@
       "type": "Series",
       "season": 3,
       "episode": 4,
-      "status": "Watching",
+      "status": "Finished",
       "rating": null,
       "durationMinutes": null,
       "note": null
@@ -535,6 +535,28 @@
       "title": "Troy",
       "type": "Movie",
       "season": null,
+      "episode": null,
+      "status": "Finished",
+      "rating": null,
+      "durationMinutes": null,
+      "note": null
+    },
+    {
+      "dateWatched": "2026-12-02",
+      "title": "The Lord of the Rings: The Rings of Power",
+      "type": "Series",
+      "season": 3,
+      "episode": null,
+      "status": "Finished",
+      "rating": null,
+      "durationMinutes": null,
+      "note": null
+    },
+    {
+      "dateWatched": "2026-12-03",
+      "title": "Blue Planet 3",
+      "type": "Series",
+      "season": 1,
       "episode": null,
       "status": "Finished",
       "rating": null,
