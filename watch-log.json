@@ -562,6 +562,17 @@
       "rating": null,
       "durationMinutes": null,
       "note": null
+    },
+    {
+      "dateWatched": "2026-12-05",
+      "title": "The Black Ball",
+      "type": "Movie",
+      "season": null,
+      "episode": null,
+      "status": "Finished",
+      "rating": null,
+      "durationMinutes": null,
+      "note": "Didn't like it much"
     }
   ]
 }
