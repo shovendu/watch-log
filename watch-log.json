@@ -573,6 +573,17 @@
       "rating": null,
       "durationMinutes": null,
       "note": "Didn't like it much"
+    },
+    {
+      "dateWatched": "2026-12-08",
+      "title": "Oxygen",
+      "type": "Movie",
+      "season": null,
+      "episode": null,
+      "status": "Finished",
+      "rating": null,
+      "durationMinutes": null,
+      "note": "Average sci-fi movie"
     }
   ]
 }
