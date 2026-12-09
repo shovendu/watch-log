@@ -584,6 +584,17 @@
       "rating": null,
       "durationMinutes": null,
       "note": "Average sci-fi movie"
+    },
+    {
+      "dateWatched": "2026-12-09",
+      "title": "Love & Other Drugs",
+      "type": "Movie",
+      "season": null,
+      "episode": null,
+      "status": "Plan to watch",
+      "rating": null,
+      "durationMinutes": null,
+      "note": "Wants a reminder to watch (2010)"
     }
   ]
 }
