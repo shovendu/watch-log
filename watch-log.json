@@ -595,6 +595,28 @@
       "rating": null,
       "durationMinutes": null,
       "note": "Average (2010)"
+    },
+    {
+      "dateWatched": "2026-12-15",
+      "title": "Klara and the Sun",
+      "type": "Movie",
+      "season": null,
+      "episode": null,
+      "status": "Finished",
+      "rating": null,
+      "durationMinutes": null,
+      "note": "Average (2026)"
+    },
+    {
+      "dateWatched": "2026-12-16",
+      "title": "Wildwood",
+      "type": "Movie",
+      "season": null,
+      "episode": null,
+      "status": "Finished",
+      "rating": null,
+      "durationMinutes": null,
+      "note": "Average (2026)"
     }
   ]
 }
