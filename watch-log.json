@@ -617,6 +617,17 @@
       "rating": null,
       "durationMinutes": null,
       "note": "Average (2026)"
+    },
+    {
+      "dateWatched": "2026-12-11",
+      "title": "Cloverfield",
+      "type": "Movie",
+      "season": null,
+      "episode": null,
+      "status": "Finished",
+      "rating": null,
+      "durationMinutes": null,
+      "note": "(2026)"
     }
   ]
 }
