@@ -189,21 +189,18 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
     '<li><span class="txt">Meeting বা report-এর কথা voice-এ বললেই Muse শুধু reminder দেবে না — ওই event-এ নিজেকে smart দেখানোর পূর্ণাঙ্গ guideline দেবে।</span></li>' +
     '<li><span class="txt">Guideline আসবে তোমার আগের point আর কথোপকথন analysis করে — generic কথা না।</span></li></ul>';
   sm.appendChild(coach);
-  if (data.situations) {
-    const sitSec = document.createElement('section');
-    sitSec.innerHTML = '<h2>কোন situation-এ কী বলবে</h2><div class="pct">Situation-এ tap করলেই ready line দেখাবে</div>';
-    data.situations.forEach(sit => {
-      const btn = document.createElement('button');
-      btn.textContent = sit.name;
-      btn.style.cssText = 'display:block;width:100%;text-align:left;background:#eef5f1;border:1px solid #cfe3d8;border-radius:12px;padding:12px 14px;margin:8px 0 0;font-size:15px;font-family:inherit;color:#14532d;font-weight:700';
-      const line = document.createElement('div');
-      line.style.cssText = 'display:none;background:#14532d;color:#fff;border-radius:12px;padding:14px;margin-top:8px;font-size:15.5px;line-height:1.6';
-      line.textContent = '“' + sit.line + '”';
-      btn.onclick = () => { line.style.display = line.style.display === 'none' ? 'block' : 'none'; };
-      sitSec.appendChild(btn);
-      sitSec.appendChild(line);
+  if (data.smartAnalysis) {
+    const a = data.smartAnalysis;
+    const asec = document.createElement('section');
+    asec.innerHTML = '<h2>' + a.topic + '</h2><p style="font-size:14.5px;line-height:1.6;color:#3d4a42;margin:0 0 6px">' + a.intro + '</p>';
+    const aul2 = document.createElement('ul');
+    a.suggestions.forEach(sg => {
+      const li = document.createElement('li');
+      li.innerHTML = '<span class="txt"><b>' + sg.title + '</b><br>' + sg.text + '</span>';
+      aul2.appendChild(li);
     });
-    sm.appendChild(sitSec);
+    asec.appendChild(aul2);
+    sm.appendChild(asec);
   }
   const allSec = document.createElement('section');
   allSec.innerHTML = '<h2>সব tip</h2>';
