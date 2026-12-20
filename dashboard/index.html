@@ -171,6 +171,35 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
   hb.appendChild(hsec);
 
   const sm = document.getElementById('tab-smart');
+  if (data.dailyCards) {
+    store.readCards = store.readCards || {};
+    const unread = data.dailyCards.filter(c => !store.readCards[c.id]);
+    const read = data.dailyCards.filter(c => store.readCards[c.id]);
+    function cardSection(title, cards, isRead){
+      if (!cards.length) return;
+      const sec2 = document.createElement('section');
+      sec2.innerHTML = '<h2>' + title + '</h2>';
+      cards.forEach(c => {
+        const div = document.createElement('div');
+        div.style.cssText = 'border:1px solid #e3eae6;border-radius:12px;padding:14px;margin-top:10px;' + (isRead ? 'opacity:.65' : '');
+        div.innerHTML = '<div style="font-size:12px;color:#8a958f">' + c.date + '</div>' +
+          '<b style="font-size:15.5px">' + c.title + '</b>' +
+          '<p style="margin:7px 0 0;font-size:14.5px;line-height:1.6">' + c.text + '</p>';
+        if (!isRead) {
+          const btn = document.createElement('button');
+          btn.textContent = '✓ পড়েছি';
+          btn.style.cssText = 'margin-top:12px;background:#14532d;color:#fff;border:none;padding:9px 16px;border-radius:99px;font-size:14px;font-weight:700;font-family:inherit';
+          btn.onclick = () => { store.readCards[c.id] = true; save(); location.reload(); };
+          div.appendChild(btn);
+        }
+        sec2.appendChild(div);
+      });
+      sm.appendChild(sec2);
+    }
+    cardSection('📬 না-পড়া suggestion (' + unread.length + ')', unread, false);
+    cardSection('✅ পড়া হয়ে গেছে', read, true);
+  }
+
   let tipIdx = new Date().getDate() % data.smartTips.length;
   const tipDiv = document.createElement('div');
   tipDiv.className = 'tip';
