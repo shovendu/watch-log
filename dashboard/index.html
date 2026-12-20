@@ -5,34 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Suvendu Dashboard</title>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1b5e4b">
+<meta name="theme-color" content="#14532d">
 <style>
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: system-ui, "Noto Sans Bengali", sans-serif; background:#f4f6f5; color:#1c2420; padding-bottom:76px; }
-  header { background:#1b5e4b; color:#fff; padding:18px 16px 14px; }
-  header h1 { margin:0; font-size:20px; }
-  header p { margin:4px 0 0; font-size:13px; opacity:.85; }
-  main { padding:14px; max-width:640px; margin:0 auto; }
-  section { background:#fff; border-radius:14px; padding:14px 16px; margin-bottom:14px; box-shadow:0 1px 4px rgba(0,0,0,.07); }
-  h2 { margin:0 0 10px; font-size:16px; color:#1b5e4b; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin:0; font-family: system-ui, "Noto Sans Bengali", sans-serif; background:#eef3f0; color:#1c2420; padding-bottom:84px; }
+  header { background:linear-gradient(135deg,#14532d,#1b7a52); color:#fff; padding:22px 18px 18px; border-radius:0 0 22px 22px; }
+  header h1 { margin:0; font-size:21px; }
+  header p { margin:5px 0 0; font-size:13px; opacity:.88; }
+  main { padding:16px 14px; max-width:640px; margin:0 auto; }
+  .focus { background:#fff7e8; border:1.5px solid #f0c36d; border-radius:16px; padding:16px; margin-bottom:14px; }
+  .focus .tag { font-size:12px; font-weight:800; color:#b26a00; letter-spacing:.4px; }
+  .focus h3 { margin:6px 0 6px; font-size:16.5px; line-height:1.45; }
+  .focus p { margin:0; font-size:14px; line-height:1.55; color:#4c4433; }
+  section { background:#fff; border-radius:16px; padding:16px; margin-bottom:14px; box-shadow:0 2px 8px rgba(20,60,40,.07); }
+  h2 { margin:0 0 8px; font-size:16px; color:#14532d; }
   ul { list-style:none; margin:0; padding:0; }
-  li { display:flex; gap:10px; align-items:flex-start; padding:9px 0; border-top:1px solid #eef1ef; font-size:15px; line-height:1.45; }
+  li { display:flex; gap:11px; align-items:flex-start; padding:10px 6px; border-top:1px solid #eef1ef; font-size:15px; line-height:1.5; border-radius:10px; }
   li:first-child { border-top:none; }
-  input[type=checkbox] { width:22px; height:22px; margin-top:1px; accent-color:#1b5e4b; flex:none; }
-  li.done .txt { text-decoration:line-through; color:#8a958f; }
-  .time { font-weight:700; color:#1b5e4b; min-width:48px; flex:none; }
-  li.now { background:#e8f3ee; border-radius:10px; padding-left:8px; padding-right:8px; }
-  .bar { height:10px; background:#e3eae6; border-radius:99px; overflow:hidden; margin:6px 0 4px; }
-  .bar div { height:100%; background:#1b5e4b; width:0; transition:width .3s; }
-  .pct { font-size:13px; color:#5b6a62; }
-  .streak { margin-left:auto; font-size:13px; color:#b26a00; font-weight:700; flex:none; }
-  .tip { background:linear-gradient(135deg,#1b5e4b,#2a7d63); color:#fff; border-radius:14px; padding:18px; margin-bottom:14px; }
-  .tip h3 { margin:0 0 8px; font-size:17px; }
-  .tip p { margin:0; font-size:15px; line-height:1.55; }
-  .tip button { margin-top:14px; background:#fff; color:#1b5e4b; border:none; padding:9px 16px; border-radius:99px; font-size:14px; font-weight:700; }
-  nav { position:fixed; bottom:0; left:0; right:0; background:#fff; display:flex; border-top:1px solid #e3eae6; }
-  nav button { flex:1; background:none; border:none; padding:12px 0 14px; font-size:14px; color:#5b6a62; font-family:inherit; }
-  nav button.active { color:#1b5e4b; font-weight:700; }
+  input[type=checkbox] { width:23px; height:23px; margin-top:1px; accent-color:#1b7a52; flex:none; }
+  li.done .txt { text-decoration:line-through; color:#93a198; }
+  .time { font-weight:800; color:#14532d; min-width:50px; flex:none; font-variant-numeric:tabular-nums; }
+  li.now { background:#e6f4ec; outline:1.5px solid #9fd3b6; }
+  li.now .time::after { content:' ●'; color:#e07b00; font-size:11px; }
+  .bar { height:11px; background:#e3eae6; border-radius:99px; overflow:hidden; margin:8px 0 5px; }
+  .bar div { height:100%; background:linear-gradient(90deg,#1b7a52,#35b57e); width:0; transition:width .35s; }
+  .pct { font-size:13px; color:#5b6a62; margin-bottom:6px; }
+  .streak { margin-left:auto; font-size:13px; color:#b26a00; font-weight:800; flex:none; }
+  .tip { background:linear-gradient(135deg,#14532d,#1f8a5c); color:#fff; border-radius:16px; padding:20px; margin-bottom:14px; box-shadow:0 4px 14px rgba(20,83,45,.25); }
+  .tip .tag { font-size:12px; font-weight:800; opacity:.85; letter-spacing:.4px; }
+  .tip h3 { margin:6px 0 8px; font-size:18px; }
+  .tip p { margin:0; font-size:15px; line-height:1.6; }
+  .tip button { margin-top:16px; background:#fff; color:#14532d; border:none; padding:10px 18px; border-radius:99px; font-size:14px; font-weight:800; }
+  nav { position:fixed; bottom:0; left:0; right:0; background:#fff; display:flex; border-top:1px solid #dde6e0; box-shadow:0 -2px 12px rgba(0,0,0,.06); }
+  nav button { flex:1; background:none; border:none; padding:10px 0 13px; font-size:13.5px; color:#6b7a70; font-family:inherit; }
+  nav button .ic { display:block; font-size:19px; margin-bottom:2px; }
+  nav button.active { color:#14532d; font-weight:800; }
   .tab { display:none; }
   .tab.active { display:block; }
 </style>
@@ -49,10 +56,10 @@
   <div class="tab" id="tab-list"></div>
 </main>
 <nav>
-  <button data-tab="today" class="active">আজ</button>
-  <button data-tab="habit">Habit</button>
-  <button data-tab="smart">Smart</button>
-  <button data-tab="list">List</button>
+  <button data-tab="today" class="active"><span class="ic">📅</span>আজ</button>
+  <button data-tab="habit"><span class="ic">🔥</span>Habit</button>
+  <button data-tab="smart"><span class="ic">💡</span>Smart</button>
+  <button data-tab="list"><span class="ic">📋</span>List</button>
 </nav>
 <script>
 const today = new Date().toISOString().slice(0,10);
@@ -65,6 +72,7 @@ document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
   document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
   b.classList.add('active');
   document.getElementById('tab-' + b.dataset.tab).classList.add('active');
+  window.scrollTo(0,0);
 });
 function checkItem(id, labelHtml, onChange){
   const li = document.createElement('li');
@@ -89,8 +97,14 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
     new Date().toLocaleDateString('bn-BD', {weekday:'long', day:'numeric', month:'long'}) +
     ' · Last update: ' + (data.updated || '');
 
-  // TODAY: routine timeline
   const t = document.getElementById('tab-today');
+  if (data.focus) {
+    const f = document.createElement('div');
+    f.className = 'focus';
+    f.innerHTML = '<div class="tag">⭐ এখনকার FOCUS</div><h3>' + data.focus.title +
+      '</h3><p>' + data.focus.detail + '</p>';
+    t.appendChild(f);
+  }
   const sec = document.createElement('section');
   sec.innerHTML = '<h2>আজকের routine</h2><div class="bar"><div id="pbar"></div></div><div class="pct" id="ppct"></div>';
   const ul = document.createElement('ul');
@@ -116,10 +130,9 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
   t.appendChild(sec);
   progress();
 
-  // HABIT: streaks
   const hb = document.getElementById('tab-habit');
   const hsec = document.createElement('section');
-  hsec.innerHTML = '<h2>প্রতিদিনের habit</h2>';
+  hsec.innerHTML = '<h2>প্রতিদিনের habit</h2><div class="pct">Tick দিলে streak বাড়বে — টানা যতদিন, তত শক্ত habit</div>';
   const hul = document.createElement('ul');
   data.habits.forEach(name => {
     store.habits[name] = store.habits[name] || {};
@@ -146,21 +159,25 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
   hsec.appendChild(hul);
   hb.appendChild(hsec);
 
-  // SMART: tips
   const sm = document.getElementById('tab-smart');
   let tipIdx = new Date().getDate() % data.smartTips.length;
   const tipDiv = document.createElement('div');
   tipDiv.className = 'tip';
   function showTip(){
     const tip = data.smartTips[tipIdx];
-    tipDiv.innerHTML = '<h3>' + tip.title + '</h3><p>' + tip.text + '</p>';
+    tipDiv.innerHTML = '<div class="tag">আজকের SMART TIP</div><h3>' + tip.title + '</h3><p>' + tip.text + '</p>';
     const btn = document.createElement('button');
-    btn.textContent = 'আরেকটা tip';
+    btn.textContent = 'আরেকটা tip →';
     btn.onclick = () => { tipIdx = (tipIdx + 1) % data.smartTips.length; showTip(); };
     tipDiv.appendChild(btn);
   }
   showTip();
   sm.appendChild(tipDiv);
+  const coach = document.createElement('section');
+  coach.innerHTML = '<h2>আসল coaching কীভাবে পাবে</h2><ul>' +
+    '<li><span class="txt">Meeting বা report-এর কথা voice-এ বললেই Muse শুধু reminder দেবে না — ওই event-এ নিজেকে smart দেখানোর পূর্ণাঙ্গ guideline দেবে।</span></li>' +
+    '<li><span class="txt">Guideline আসবে তোমার আগের point আর কথোপকথন analysis করে — generic কথা না।</span></li></ul>';
+  sm.appendChild(coach);
   const allSec = document.createElement('section');
   allSec.innerHTML = '<h2>সব tip</h2>';
   const aul = document.createElement('ul');
@@ -172,7 +189,6 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
   allSec.appendChild(aul);
   sm.appendChild(allSec);
 
-  // LIST: sections
   const ls = document.getElementById('tab-list');
   data.sections.forEach(s2 => {
     const section = document.createElement('section');
