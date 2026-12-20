@@ -105,6 +105,17 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
       '</h3><p>' + data.focus.detail + '</p>';
     t.appendChild(f);
   }
+  if (data.tasks) {
+    const tsec = document.createElement('section');
+    tsec.innerHTML = '<h2>✅ আমার task</h2>';
+    const tul = document.createElement('ul');
+    data.tasks.forEach(task => {
+      tul.appendChild(checkItem('task:' + task.text,
+        task.text + (task.due ? ' <b style="color:#b26a00">(' + task.due + ')</b>' : '')));
+    });
+    tsec.appendChild(tul);
+    t.appendChild(tsec);
+  }
   const sec = document.createElement('section');
   sec.innerHTML = '<h2>আজকের routine</h2><div class="bar"><div id="pbar"></div></div><div class="pct" id="ppct"></div>';
   const ul = document.createElement('ul');
