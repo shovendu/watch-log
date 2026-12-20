@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suvendu Dashboard</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1b5e4b">
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, "Noto Sans Bengali", sans-serif; background:#f4f6f5; color:#1c2420; }
+  header { background:#1b5e4b; color:#fff; padding:18px 16px 14px; position:sticky; top:0; }
+  header h1 { margin:0; font-size:20px; }
+  header p { margin:4px 0 0; font-size:13px; opacity:.85; }
+  main { padding:14px; max-width:640px; margin:0 auto; }
+  section { background:#fff; border-radius:14px; padding:14px 16px; margin-bottom:14px; box-shadow:0 1px 4px rgba(0,0,0,.07); }
+  h2 { margin:0 0 10px; font-size:16px; color:#1b5e4b; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { display:flex; gap:10px; align-items:flex-start; padding:8px 0; border-top:1px solid #eef1ef; font-size:15px; line-height:1.45; }
+  li:first-child { border-top:none; }
+  input[type=checkbox] { width:20px; height:20px; margin-top:1px; accent-color:#1b5e4b; flex:none; }
+  li.done span { text-decoration:line-through; color:#8a958f; }
+  .empty { color:#8a958f; font-size:14px; }
+  footer { text-align:center; color:#8a958f; font-size:12px; padding:6px 0 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Suvendu Dashboard</h1>
+  <p id="updated">Loading…</p>
+</header>
+<main id="app"></main>
+<footer>Voice-এ বললেই Muse update করে দেবে</footer>
+<script>
+const KEY = 'dashboard-checks-v1';
+const checks = JSON.parse(localStorage.getItem(KEY) || '{}');
+fetch('data.json?t=' + Date.now())
+  .then(r => r.json())
+  .then(data => {
+    document.getElementById('updated').textContent = 'Last update: ' + (data.updated || '');
+    const app = document.getElementById('app');
+    data.sections.forEach(sec => {
+      const s = document.createElement('section');
+      const h = document.createElement('h2');
+      h.textContent = sec.title;
+      s.appendChild(h);
+      const ul = document.createElement('ul');
+      if (!sec.items.length) {
+        const li = document.createElement('li');
+        li.innerHTML = '<span class="empty">খালি</span>';
+        ul.appendChild(li);
+      }
+      sec.items.forEach((item, i) => {
+        const id = sec.id + ':' + item.text;
+        const li = document.createElement('li');
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.checked = checks[id] !== undefined ? checks[id] : !!item.done;
+        const span = document.createElement('span');
+        span.textContent = item.text;
+        li.className = cb.checked ? 'done' : '';
+        cb.addEventListener('change', () => {
+          checks[id] = cb.checked;
+          localStorage.setItem(KEY, JSON.stringify(checks));
+          li.className = cb.checked ? 'done' : '';
+        });
+        li.appendChild(cb);
+        li.appendChild(span);
+        ul.appendChild(li);
+      });
+      s.appendChild(ul);
+      app.appendChild(s);
+    });
+  })
+  .catch(() => {
+    document.getElementById('updated').textContent = 'Data load হয়নি — internet check করো';
+  });
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
