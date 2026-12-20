@@ -193,7 +193,7 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
   tipDiv.className = 'tip';
   function showTip(){
     const tip = data.smartTips[tipIdx];
-    tipDiv.innerHTML = '<div class="tag">TODAY'S SMART TIP</div><h3>' + tip.title + '</h3><p>' + tip.text + '</p>';
+    tipDiv.innerHTML = '<div class="tag">TODAY’S SMART TIP</div><h3>' + tip.title + '</h3><p>' + tip.text + '</p>';
     const btn = document.createElement('button');
     btn.textContent = 'Another tip →';
     btn.onclick = () => { tipIdx = (tipIdx + 1) % data.smartTips.length; showTip(); };
