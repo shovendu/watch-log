@@ -8,20 +8,33 @@
 <meta name="theme-color" content="#1b5e4b">
 <style>
   * { box-sizing: border-box; }
-  body { margin:0; font-family: system-ui, "Noto Sans Bengali", sans-serif; background:#f4f6f5; color:#1c2420; }
-  header { background:#1b5e4b; color:#fff; padding:18px 16px 14px; position:sticky; top:0; }
+  body { margin:0; font-family: system-ui, "Noto Sans Bengali", sans-serif; background:#f4f6f5; color:#1c2420; padding-bottom:76px; }
+  header { background:#1b5e4b; color:#fff; padding:18px 16px 14px; }
   header h1 { margin:0; font-size:20px; }
   header p { margin:4px 0 0; font-size:13px; opacity:.85; }
   main { padding:14px; max-width:640px; margin:0 auto; }
   section { background:#fff; border-radius:14px; padding:14px 16px; margin-bottom:14px; box-shadow:0 1px 4px rgba(0,0,0,.07); }
   h2 { margin:0 0 10px; font-size:16px; color:#1b5e4b; }
   ul { list-style:none; margin:0; padding:0; }
-  li { display:flex; gap:10px; align-items:flex-start; padding:8px 0; border-top:1px solid #eef1ef; font-size:15px; line-height:1.45; }
+  li { display:flex; gap:10px; align-items:flex-start; padding:9px 0; border-top:1px solid #eef1ef; font-size:15px; line-height:1.45; }
   li:first-child { border-top:none; }
-  input[type=checkbox] { width:20px; height:20px; margin-top:1px; accent-color:#1b5e4b; flex:none; }
-  li.done span { text-decoration:line-through; color:#8a958f; }
-  .empty { color:#8a958f; font-size:14px; }
-  footer { text-align:center; color:#8a958f; font-size:12px; padding:6px 0 24px; }
+  input[type=checkbox] { width:22px; height:22px; margin-top:1px; accent-color:#1b5e4b; flex:none; }
+  li.done .txt { text-decoration:line-through; color:#8a958f; }
+  .time { font-weight:700; color:#1b5e4b; min-width:48px; flex:none; }
+  li.now { background:#e8f3ee; border-radius:10px; padding-left:8px; padding-right:8px; }
+  .bar { height:10px; background:#e3eae6; border-radius:99px; overflow:hidden; margin:6px 0 4px; }
+  .bar div { height:100%; background:#1b5e4b; width:0; transition:width .3s; }
+  .pct { font-size:13px; color:#5b6a62; }
+  .streak { margin-left:auto; font-size:13px; color:#b26a00; font-weight:700; flex:none; }
+  .tip { background:linear-gradient(135deg,#1b5e4b,#2a7d63); color:#fff; border-radius:14px; padding:18px; margin-bottom:14px; }
+  .tip h3 { margin:0 0 8px; font-size:17px; }
+  .tip p { margin:0; font-size:15px; line-height:1.55; }
+  .tip button { margin-top:14px; background:#fff; color:#1b5e4b; border:none; padding:9px 16px; border-radius:99px; font-size:14px; font-weight:700; }
+  nav { position:fixed; bottom:0; left:0; right:0; background:#fff; display:flex; border-top:1px solid #e3eae6; }
+  nav button { flex:1; background:none; border:none; padding:12px 0 14px; font-size:14px; color:#5b6a62; font-family:inherit; }
+  nav button.active { color:#1b5e4b; font-weight:700; }
+  .tab { display:none; }
+  .tab.active { display:block; }
 </style>
 </head>
 <body>
@@ -29,52 +42,151 @@
   <h1>Suvendu Dashboard</h1>
   <p id="updated">Loading…</p>
 </header>
-<main id="app"></main>
-<footer>Voice-এ বললেই Muse update করে দেবে</footer>
+<main>
+  <div class="tab active" id="tab-today"></div>
+  <div class="tab" id="tab-habit"></div>
+  <div class="tab" id="tab-smart"></div>
+  <div class="tab" id="tab-list"></div>
+</main>
+<nav>
+  <button data-tab="today" class="active">আজ</button>
+  <button data-tab="habit">Habit</button>
+  <button data-tab="smart">Smart</button>
+  <button data-tab="list">List</button>
+</nav>
 <script>
-const KEY = 'dashboard-checks-v1';
-const checks = JSON.parse(localStorage.getItem(KEY) || '{}');
-fetch('data.json?t=' + Date.now())
-  .then(r => r.json())
-  .then(data => {
-    document.getElementById('updated').textContent = 'Last update: ' + (data.updated || '');
-    const app = document.getElementById('app');
-    data.sections.forEach(sec => {
-      const s = document.createElement('section');
-      const h = document.createElement('h2');
-      h.textContent = sec.title;
-      s.appendChild(h);
-      const ul = document.createElement('ul');
-      if (!sec.items.length) {
-        const li = document.createElement('li');
-        li.innerHTML = '<span class="empty">খালি</span>';
-        ul.appendChild(li);
-      }
-      sec.items.forEach((item, i) => {
-        const id = sec.id + ':' + item.text;
-        const li = document.createElement('li');
-        const cb = document.createElement('input');
-        cb.type = 'checkbox';
-        cb.checked = checks[id] !== undefined ? checks[id] : !!item.done;
-        const span = document.createElement('span');
-        span.textContent = item.text;
-        li.className = cb.checked ? 'done' : '';
-        cb.addEventListener('change', () => {
-          checks[id] = cb.checked;
-          localStorage.setItem(KEY, JSON.stringify(checks));
-          li.className = cb.checked ? 'done' : '';
-        });
-        li.appendChild(cb);
-        li.appendChild(span);
-        ul.appendChild(li);
-      });
-      s.appendChild(ul);
-      app.appendChild(s);
-    });
-  })
-  .catch(() => {
-    document.getElementById('updated').textContent = 'Data load হয়নি — internet check করো';
+const today = new Date().toISOString().slice(0,10);
+const store = JSON.parse(localStorage.getItem('dash-v2') || '{}');
+store.checks = store.checks || {};
+store.habits = store.habits || {};
+function save(){ localStorage.setItem('dash-v2', JSON.stringify(store)); }
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('nav button').forEach(x => x.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  document.getElementById('tab-' + b.dataset.tab).classList.add('active');
+});
+function checkItem(id, labelHtml, onChange){
+  const li = document.createElement('li');
+  const cb = document.createElement('input');
+  cb.type = 'checkbox';
+  cb.checked = !!store.checks[id];
+  const span = document.createElement('span');
+  span.className = 'txt';
+  span.innerHTML = labelHtml;
+  li.className = cb.checked ? 'done' : '';
+  cb.onchange = () => {
+    store.checks[id] = cb.checked;
+    save();
+    li.className = cb.checked ? 'done' : '';
+    if (onChange) onChange();
+  };
+  li.appendChild(cb); li.appendChild(span);
+  return li;
+}
+fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
+  document.getElementById('updated').textContent =
+    new Date().toLocaleDateString('bn-BD', {weekday:'long', day:'numeric', month:'long'}) +
+    ' · Last update: ' + (data.updated || '');
+
+  // TODAY: routine timeline
+  const t = document.getElementById('tab-today');
+  const sec = document.createElement('section');
+  sec.innerHTML = '<h2>আজকের routine</h2><div class="bar"><div id="pbar"></div></div><div class="pct" id="ppct"></div>';
+  const ul = document.createElement('ul');
+  const now = new Date(); const nowMin = now.getHours()*60 + now.getMinutes();
+  let currentIdx = -1;
+  data.routine.forEach((r, i) => {
+    const [h,m] = r.time.split(':').map(Number);
+    if (h*60+m <= nowMin) currentIdx = i;
   });
+  function progress(){
+    const done = data.routine.filter(r => store.checks[today+':r:'+r.time]).length;
+    const pct = Math.round(done / data.routine.length * 100);
+    document.getElementById('pbar').style.width = pct + '%';
+    document.getElementById('ppct').textContent = done + '/' + data.routine.length + ' হয়েছে (' + pct + '%)';
+  }
+  data.routine.forEach((r, i) => {
+    const li = checkItem(today+':r:'+r.time,
+      '<span class="time">' + r.time + '</span> ' + r.text, progress);
+    if (i === currentIdx) li.classList.add('now');
+    ul.appendChild(li);
+  });
+  sec.appendChild(ul);
+  t.appendChild(sec);
+  progress();
+
+  // HABIT: streaks
+  const hb = document.getElementById('tab-habit');
+  const hsec = document.createElement('section');
+  hsec.innerHTML = '<h2>প্রতিদিনের habit</h2>';
+  const hul = document.createElement('ul');
+  data.habits.forEach(name => {
+    store.habits[name] = store.habits[name] || {};
+    const li = document.createElement('li');
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.checked = !!store.habits[name][today];
+    const span = document.createElement('span');
+    span.className = 'txt'; span.textContent = name;
+    const streak = document.createElement('span');
+    streak.className = 'streak';
+    function calcStreak(){
+      let s = 0; const d = new Date();
+      if (!store.habits[name][today]) d.setDate(d.getDate()-1);
+      while (store.habits[name][d.toISOString().slice(0,10)]) { s++; d.setDate(d.getDate()-1); }
+      streak.textContent = s > 0 ? '🔥 ' + s + ' দিন' : '';
+      li.className = cb.checked ? 'done' : '';
+    }
+    cb.onchange = () => { store.habits[name][today] = cb.checked; save(); calcStreak(); };
+    li.appendChild(cb); li.appendChild(span); li.appendChild(streak);
+    hul.appendChild(li);
+    calcStreak();
+  });
+  hsec.appendChild(hul);
+  hb.appendChild(hsec);
+
+  // SMART: tips
+  const sm = document.getElementById('tab-smart');
+  let tipIdx = new Date().getDate() % data.smartTips.length;
+  const tipDiv = document.createElement('div');
+  tipDiv.className = 'tip';
+  function showTip(){
+    const tip = data.smartTips[tipIdx];
+    tipDiv.innerHTML = '<h3>' + tip.title + '</h3><p>' + tip.text + '</p>';
+    const btn = document.createElement('button');
+    btn.textContent = 'আরেকটা tip';
+    btn.onclick = () => { tipIdx = (tipIdx + 1) % data.smartTips.length; showTip(); };
+    tipDiv.appendChild(btn);
+  }
+  showTip();
+  sm.appendChild(tipDiv);
+  const allSec = document.createElement('section');
+  allSec.innerHTML = '<h2>সব tip</h2>';
+  const aul = document.createElement('ul');
+  data.smartTips.forEach(tip => {
+    const li = document.createElement('li');
+    li.innerHTML = '<span class="txt"><b>' + tip.title + '</b> — ' + tip.text + '</span>';
+    aul.appendChild(li);
+  });
+  allSec.appendChild(aul);
+  sm.appendChild(allSec);
+
+  // LIST: sections
+  const ls = document.getElementById('tab-list');
+  data.sections.forEach(s2 => {
+    const section = document.createElement('section');
+    section.innerHTML = '<h2>' + s2.title + '</h2>';
+    const sul = document.createElement('ul');
+    s2.items.forEach(item => {
+      sul.appendChild(checkItem('list:' + s2.id + ':' + item.text, item.text));
+    });
+    section.appendChild(sul);
+    ls.appendChild(section);
+  });
+}).catch(() => {
+  document.getElementById('updated').textContent = 'Data load হয়নি — internet check করো';
+});
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script>
 </body>
