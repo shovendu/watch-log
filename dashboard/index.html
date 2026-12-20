@@ -56,10 +56,10 @@
   <div class="tab" id="tab-list"></div>
 </main>
 <nav>
-  <button data-tab="today" class="active"><span class="ic">📅</span>আজ</button>
-  <button data-tab="habit"><span class="ic">🔥</span>Habit</button>
+  <button data-tab="today" class="active"><span class="ic">📅</span>Today</button>
+  <button data-tab="habit"><span class="ic">🔥</span>Habits</button>
   <button data-tab="smart"><span class="ic">💡</span>Smart</button>
-  <button data-tab="list"><span class="ic">📋</span>List</button>
+  <button data-tab="list"><span class="ic">📋</span>Lists</button>
 </nav>
 <script>
 const today = new Date().toISOString().slice(0,10);
@@ -107,7 +107,7 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
   }
   if (data.tasks) {
     const tsec = document.createElement('section');
-    tsec.innerHTML = '<h2>✅ আমার task</h2>';
+    tsec.innerHTML = '<h2>My Tasks</h2>';
     const tul = document.createElement('ul');
     data.tasks.forEach(task => {
       tul.appendChild(checkItem('task:' + task.text,
@@ -117,7 +117,7 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
     t.appendChild(tsec);
   }
   const sec = document.createElement('section');
-  sec.innerHTML = '<h2>আজকের routine</h2><div class="bar"><div id="pbar"></div></div><div class="pct" id="ppct"></div>';
+  sec.innerHTML = '<h2>Today’s Routine</h2><div class="bar"><div id="pbar"></div></div><div class="pct" id="ppct"></div>';
   const ul = document.createElement('ul');
   const now = new Date(); const nowMin = now.getHours()*60 + now.getMinutes();
   let currentIdx = -1;
@@ -143,7 +143,7 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
 
   const hb = document.getElementById('tab-habit');
   const hsec = document.createElement('section');
-  hsec.innerHTML = '<h2>প্রতিদিনের habit</h2><div class="pct">Tick দিলে streak বাড়বে — টানা যতদিন, তত শক্ত habit</div>';
+  hsec.innerHTML = '<h2>Daily Habits</h2><div class="pct">Tick দিলে streak বাড়বে — টানা যতদিন, তত শক্ত habit</div>';
   const hul = document.createElement('ul');
   data.habits.forEach(name => {
     store.habits[name] = store.habits[name] || {};
@@ -187,7 +187,7 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
           '<p style="margin:7px 0 0;font-size:14.5px;line-height:1.6">' + c.text + '</p>';
         if (!isRead) {
           const btn = document.createElement('button');
-          btn.textContent = '✓ পড়েছি';
+          btn.textContent = '✓ Mark as read';
           btn.style.cssText = 'margin-top:12px;background:#14532d;color:#fff;border:none;padding:9px 16px;border-radius:99px;font-size:14px;font-weight:700;font-family:inherit';
           btn.onclick = () => { store.readCards[c.id] = true; save(); location.reload(); };
           div.appendChild(btn);
@@ -196,8 +196,8 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
       });
       sm.appendChild(sec2);
     }
-    cardSection('📬 না-পড়া suggestion (' + unread.length + ')', unread, false);
-    cardSection('✅ পড়া হয়ে গেছে', read, true);
+    cardSection('Unread Suggestions (' + unread.length + ')', unread, false);
+    cardSection('Already Read', read, true);
   }
 
   let tipIdx = new Date().getDate() % data.smartTips.length;
@@ -205,16 +205,16 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
   tipDiv.className = 'tip';
   function showTip(){
     const tip = data.smartTips[tipIdx];
-    tipDiv.innerHTML = '<div class="tag">আজকের SMART TIP</div><h3>' + tip.title + '</h3><p>' + tip.text + '</p>';
+    tipDiv.innerHTML = '<div class="tag">TODAY'S SMART TIP</div><h3>' + tip.title + '</h3><p>' + tip.text + '</p>';
     const btn = document.createElement('button');
-    btn.textContent = 'আরেকটা tip →';
+    btn.textContent = 'Another tip →';
     btn.onclick = () => { tipIdx = (tipIdx + 1) % data.smartTips.length; showTip(); };
     tipDiv.appendChild(btn);
   }
   showTip();
   sm.appendChild(tipDiv);
   const coach = document.createElement('section');
-  coach.innerHTML = '<h2>আসল coaching কীভাবে পাবে</h2><ul>' +
+  coach.innerHTML = '<h2>How Your Coaching Works</h2><ul>' +
     '<li><span class="txt">Meeting বা report-এর কথা voice-এ বললেই Muse শুধু reminder দেবে না — ওই event-এ নিজেকে smart দেখানোর পূর্ণাঙ্গ guideline দেবে।</span></li>' +
     '<li><span class="txt">Guideline আসবে তোমার আগের point আর কথোপকথন analysis করে — generic কথা না।</span></li></ul>';
   sm.appendChild(coach);
@@ -232,7 +232,7 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
     sm.appendChild(asec);
   }
   const allSec = document.createElement('section');
-  allSec.innerHTML = '<h2>সব tip</h2>';
+  allSec.innerHTML = '<h2>All Tips</h2>';
   const aul = document.createElement('ul');
   data.smartTips.forEach(tip => {
     const li = document.createElement('li');
@@ -254,7 +254,7 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
     ls.appendChild(section);
   });
 }).catch(() => {
-  document.getElementById('updated').textContent = 'Data load হয়নি — internet check করো';
+  document.getElementById('updated').textContent = 'Could not load data — check your internet';
 });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script>
