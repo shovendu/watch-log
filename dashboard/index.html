@@ -188,48 +188,6 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
     cardSection('Already Read', read, true);
   }
 
-  let tipIdx = new Date().getDate() % data.smartTips.length;
-  const tipDiv = document.createElement('div');
-  tipDiv.className = 'tip';
-  function showTip(){
-    const tip = data.smartTips[tipIdx];
-    tipDiv.innerHTML = '<div class="tag">TODAY’S SMART TIP</div><h3>' + tip.title + '</h3><p>' + tip.text + '</p>';
-    const btn = document.createElement('button');
-    btn.textContent = 'Another tip →';
-    btn.onclick = () => { tipIdx = (tipIdx + 1) % data.smartTips.length; showTip(); };
-    tipDiv.appendChild(btn);
-  }
-  showTip();
-  sm.appendChild(tipDiv);
-  const coach = document.createElement('section');
-  coach.innerHTML = '<h2>How Your Coaching Works</h2><ul>' +
-    '<li><span class="txt">Meeting বা report-এর কথা voice-এ বললেই Muse শুধু reminder দেবে না — ওই event-এ নিজেকে smart দেখানোর পূর্ণাঙ্গ guideline দেবে।</span></li>' +
-    '<li><span class="txt">Guideline আসবে তোমার আগের point আর কথোপকথন analysis করে — generic কথা না।</span></li></ul>';
-  sm.appendChild(coach);
-  if (data.smartAnalysis) {
-    const a = data.smartAnalysis;
-    const asec = document.createElement('section');
-    asec.innerHTML = '<h2>' + a.topic + '</h2><p style="font-size:14.5px;line-height:1.6;color:#3d4a42;margin:0 0 6px">' + a.intro + '</p>';
-    const aul2 = document.createElement('ul');
-    a.suggestions.forEach(sg => {
-      const li = document.createElement('li');
-      li.innerHTML = '<span class="txt"><b>' + sg.title + '</b><br>' + sg.text + '</span>';
-      aul2.appendChild(li);
-    });
-    asec.appendChild(aul2);
-    sm.appendChild(asec);
-  }
-  const allSec = document.createElement('section');
-  allSec.innerHTML = '<h2>All Tips</h2>';
-  const aul = document.createElement('ul');
-  data.smartTips.forEach(tip => {
-    const li = document.createElement('li');
-    li.innerHTML = '<span class="txt"><b>' + tip.title + '</b> — ' + tip.text + '</span>';
-    aul.appendChild(li);
-  });
-  allSec.appendChild(aul);
-  sm.appendChild(allSec);
-
   const ls = document.getElementById('tab-list');
   data.sections.forEach(s2 => {
     const section = document.createElement('section');
