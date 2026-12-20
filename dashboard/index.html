@@ -101,42 +101,30 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(data => {
   if (data.focus) {
     const f = document.createElement('div');
     f.className = 'focus';
-    f.innerHTML = '<div class="tag">⭐ এখনকার FOCUS</div><h3>' + data.focus.title +
+    f.innerHTML = '<div class="tag">CURRENT FOCUS</div><h3>' + data.focus.title +
       '</h3><p>' + data.focus.detail + '</p>';
     t.appendChild(f);
   }
-  if (data.tasks) {
-    const tsec = document.createElement('section');
-    tsec.innerHTML = '<h2>My Tasks</h2>';
-    const tul = document.createElement('ul');
-    data.tasks.forEach(task => {
-      tul.appendChild(checkItem('task:' + task.text,
-        task.text + (task.due ? ' <b style="color:#b26a00">(' + task.due + ')</b>' : '')));
-    });
-    tsec.appendChild(tul);
-    t.appendChild(tsec);
-  }
   const sec = document.createElement('section');
-  sec.innerHTML = '<h2>Today’s Routine</h2><div class="bar"><div id="pbar"></div></div><div class="pct" id="ppct"></div>';
+  sec.innerHTML = '<h2>Today’s Schedule</h2><div class="bar"><div id="pbar"></div></div><div class="pct" id="ppct"></div>';
   const ul = document.createElement('ul');
   const now = new Date(); const nowMin = now.getHours()*60 + now.getMinutes();
   let currentIdx = -1;
-  data.routine.forEach((r, i) => {
-    const [h,m] = r.time.split(':').map(Number);
-    if (h*60+m <= nowMin) currentIdx = i;
-  });
-  function progress(){
-    const done = data.routine.filter(r => store.checks[today+':r:'+r.time]).length;
-    const pct = Math.round(done / data.routine.length * 100);
-    document.getElementById('pbar').style.width = pct + '%';
-    document.getElementById('ppct').textContent = done + '/' + data.routine.length + ' হয়েছে (' + pct + '%)';
-  }
-  data.routine.forEach((r, i) => {
-    const li = checkItem(today+':r:'+r.time,
-      '<span class="time">' + r.time + '</span> ' + r.text, progress);
-    if (i === currentIdx) li.classList.add('now');
+  const sched = data.routine.map(r => ({time:r.time, text:r.text}))
+    .concat((data.todayTasks||[]).map(t => ({time:t.time, text:t.text, task:true})))
+    .sort((a,b) => a.time.localeCompare(b.time));
+  sched.forEach(item => {
+    const li = checkItem('sched:' + item.time + item.text,
+      '<b style="color:#14532d">' + item.time + '</b> &nbsp;' + item.text, progress);
+    if (item.task) li.style.background = '#fff8e6';
     ul.appendChild(li);
   });
+  function progress(){
+    const done = sched.filter(i => store.checks['sched:'+i.time+i.text]).length;
+    const pct = Math.round(done / sched.length * 100);
+    document.getElementById('pbar').style.width = pct + '%';
+    document.getElementById('ppct').textContent = done + '/' + sched.length + ' done (' + pct + '%)';
+  }
   sec.appendChild(ul);
   t.appendChild(sec);
   progress();
