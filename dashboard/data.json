@@ -204,8 +204,8 @@
  ],
  "updated": "2026-12-23 (আজকের final plan)",
  "focus": {
-  "title": "আজকের প্রমাণ: সংখ্যা notebook-এ, মুখে নয়",
-  "detail": "GM Sir-এর সামনে ঘাম আর ডেটা ভুলে যাওয়া কমাতে আজ সব key number notebook-এ লিখে নিয়ে যাও। সকালে diary-তে GM update হ্যাঁ/না ঠিক করো।"
+  "title": "আজকের প্রমাণ: শুক্রবারের দায়িত্ব ঠিক করে বের হও",
+  "text": "কাল শুক্রবার weekly off। TMP আর blower ampere reading কে নেবে, Ridoy-কে আজই বলে whiteboard-এ লিখে দাও — historical TMP graph-এ gap যেন পরিকল্পিত দেখায়।"
  },
  "smartAnalysis": {
   "topic": "Life Analysis: জ্ঞান আছে, চাপে recall আটকায়",
@@ -252,24 +252,20 @@
  "todayTasks": [
   {
    "time": "08:00",
-   "text": "Diary plan টিমের সামনে + এক লাইন: \"GM update: হ্যাঁ/না\"। হ্যাঁ হলে 10:30 fixed slot।"
+   "text": "Diary plan টিমের সামনে + \"GM update: হ্যাঁ/না\" সিদ্ধান্ত।"
   },
   {
    "time": "09:00",
    "text": "TMP train অনুযায়ী permeate flow সহ মাপাও — historical graph-এর data।"
   },
   {
-   "time": "10:30",
-   "text": "GM update (যদি সকালে হ্যাঁ হয়): notebook-এ সংখ্যা লিখে নিয়ে যাও, এক point, আস্তে বলো।"
-  },
-  {
    "time": "14:00",
-   "text": "Log check এক round-এ: blower ampere, whiteboard, TMP reading।"
+   "text": "Log check এক round-এ: blower ampere, whiteboard, TMP reading। শুক্রবারের reading দায়িত্ব Ridoy-কে বলে whiteboard-এ লিখে দাও।"
   },
   {
    "time": "16:30",
-   "text": "Plan update + কালকের main work diary-তে।"
+   "text": "শনিবারের প্রথম কাজ diary-তে এক লাইনে লিখে বের হও — কাল পুরো off।"
   }
  ],
- "dateLabel": "Wednesday, 23 December 2026"
+ "dateLabel": "Thursday, 24 December 2026"
 }
