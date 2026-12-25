@@ -36,6 +36,14 @@
     {
      "done": false,
      "text": "22 Dec: GM Sir-কে দুইবার update, team happy — আটকেছে শুধু চাপে data recall; fix হলো notebook-এ সংখ্যা"
+    },
+    {
+     "done": false,
+     "text": "24 Dec: প্রতি মাসের শেষে GM Sir-কে total other + MBR performance report mail — নিজের দায়িত্ব হিসেবে নোট করলে"
+    },
+    {
+     "done": false,
+     "text": "24 Dec: নিজের নীতি — প্রতিটা কাজ শেষ হওয়ার সময় ঠিকঠাক monitoring করলেই performance অনেক ভালো হবে; checklist বানানো হলো"
     }
    ]
   },
@@ -48,22 +56,22 @@
     },
     {
      "done": false,
-     "text": "09:00 থেকে TMP measurement প্রতি ১–২ ঘণ্টা — train অনুযায়ী আলাদা করে, permeate flow সহ"
+     "text": "Ridoy-র কাছ থেকে আগের মাসের report format — month-end-এর data checklist মিলিয়ে নাও"
     },
     {
      "done": false,
-     "text": "10:30 GM slot শুধু সিদ্ধান্ত হ্যাঁ হলে — এক point, notebook হাতে"
+     "text": "TMP train অনুযায়ী, permeate flow সহ — শুক্রবারের gap log-এ ঠিকঠাক লেখা আছে কিনা দেখো"
     },
     {
      "done": false,
-     "text": "14:00 blower ampere log + whiteboard check"
+     "text": "একটা কাজের closing time-এ checklist monitoring — নিজের নীতির প্রথম প্রয়োগ"
     },
     {
      "done": false,
-     "text": "16:30 দিনের update + কালকের main কাজ diary-তে"
+     "text": "16:30 দিনের update + রবিবারের main কাজ diary-তে"
     }
    ],
-   "title": "Today — Main Work"
+   "title": "Saturday — First Work"
   },
   {
    "id": "gm-points",
@@ -155,6 +163,10 @@
     {
      "done": false,
      "text": "GM update-এর সিদ্ধান্ত সকালে diary-তে; যাওয়া থাকলে 10:30-এ, দিন শেষে না"
+    },
+    {
+     "done": false,
+     "text": "কাজ শেষ হওয়ার সময় monitoring — maintenance হোক operation হোক, closing check ছাড়া কাজ শেষ না"
     }
    ],
    "title": "My Decisions"
@@ -202,10 +214,10 @@
    "title": "শোনা বেশি, বলা কম"
   }
  ],
- "updated": "2026-12-23 (আজকের final plan)",
+ "updated": "2026-12-25 (weekly off)",
  "focus": {
-  "title": "আজকের প্রমাণ: শুক্রবারের দায়িত্ব ঠিক করে বের হও",
-  "text": "কাল শুক্রবার weekly off। TMP আর blower ampere reading কে নেবে, Ridoy-কে আজই বলে whiteboard-এ লিখে দাও — historical TMP graph-এ gap যেন পরিকল্পিত দেখায়।"
+  "title": "আজ weekly off — শনিবারই আসল শুরু",
+  "text": "আজ duty plan নেই। শনিবার সকালে প্রথম কাজ দুইটা: Ridoy-র কাছ থেকে আগের মাসের report format নেওয়া (month-end-এর জন্য), আর একটা কাজের closing time-এ checklist ধরে নিজে monitoring করা — তোমার নিজের নীতি দিয়েই সপ্তাহ শুরু।"
  },
  "smartAnalysis": {
   "topic": "Life Analysis: জ্ঞান আছে, চাপে recall আটকায়",
@@ -247,25 +259,27 @@
    "date": "2026-12-23",
    "title": "সংখ্যা notebook-এ, মুখে নয়",
    "text": "উদাহরণ: 22 Dec GM Sir-এর সামনে ঘাম হচ্ছিল, আগে দেখে যাওয়া data ভেতরে মনে পড়েনি। Analysis: তুমি data double-check করো, জ্ঞান ঠিক আছে — চাপে recall আটকায়। Practice: আজ GM update থাকলে যাওয়ার আগে সব key number notebook-এ লিখো, ভেতরে কাগজ দেখে এক point ধীরে বলো।"
+  },
+  {
+   "id": "closing-monitoring",
+   "date": "2026-12-25",
+   "title": "কাজ শেষ মানেই closing check",
+   "text": "উদাহরণ: 24 Dec তুমি নিজেই বললে — প্রতিটা কাজ শেষ হওয়ার সময় ঠিকঠাক monitoring করতে পারলে performance অনেক ভালো হবে, তারপর সব কাজের checklist চাইলে। Analysis: এটা শুধু plant-এর নিয়ম না, এটাই তোমার manager হিসেবে পরিচয় — কাজ বুঝিয়ে দেওয়া তোমার strength, closing check যোগ হলে team বুঝবে তুমি শেষ পর্যন্ত দেখো। Practice: শনিবার একটা কাজ বেছে শেষ হওয়ার সময় checklist ধরে নিজে verify করো, আর team-কে এক লাইনে বলো: 'কাজ শেষ মানে check শেষ — এভাবেই performance বাড়ে।'"
   }
  ],
  "todayTasks": [
   {
-   "time": "08:00",
-   "text": "Diary plan টিমের সামনে + \"GM update: হ্যাঁ/না\" সিদ্ধান্ত।"
+   "time": "আজ",
+   "text": "Weekly off — plant-এর plan আজ নেই, শনিবার থেকে শুরু।"
   },
   {
-   "time": "09:00",
-   "text": "TMP train অনুযায়ী permeate flow সহ মাপাও — historical graph-এর data।"
+   "time": "শনি 08:00",
+   "text": "Ridoy-র কাছ থেকে আগের মাসের total other + MBR performance report-এর format নাও — 31 Dec month-end mail-এর প্রস্তুতি এখান থেকেই।"
   },
   {
-   "time": "14:00",
-   "text": "Log check এক round-এ: blower ampere, whiteboard, TMP reading। শুক্রবারের reading দায়িত্ব Ridoy-কে বলে whiteboard-এ লিখে দাও।"
-  },
-  {
-   "time": "16:30",
-   "text": "শনিবারের প্রথম কাজ diary-তে এক লাইনে লিখে বের হও — কাল পুরো off।"
+   "time": "শনি",
+   "text": "একটা কাজ শেষ হওয়ার সময় checklist ধরে closing monitoring নিজে করো, team-কে এক লাইনে কারণটা বুঝিয়ে দাও।"
   }
  ],
- "dateLabel": "Thursday, 24 December 2026"
+ "dateLabel": "Friday, 25 December 2026"
 }
