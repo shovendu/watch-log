@@ -216,8 +216,8 @@
  ],
  "updated": "2026-12-25 (weekly off)",
  "focus": {
-  "title": "আজ weekly off — শনিবারই আসল শুরু",
-  "text": "আজ duty plan নেই। শনিবার সকালে প্রথম কাজ দুইটা: Ridoy-র কাছ থেকে আগের মাসের report format নেওয়া (month-end-এর জন্য), আর একটা কাজের closing time-এ checklist ধরে নিজে monitoring করা — তোমার নিজের নীতি দিয়েই সপ্তাহ শুরু।"
+  "title": "আজকের প্রমাণ: নিজের idea নিজে implement",
+  "text": "তোমার দুইটা idea আজ কাজে লাগাও — month-end report-এর format আগেই সংগ্রহ, আর একটা কাজের closing time-এ checklist monitoring।"
  },
  "smartAnalysis": {
   "topic": "Life Analysis: জ্ঞান আছে, চাপে recall আটকায়",
@@ -269,17 +269,25 @@
  ],
  "todayTasks": [
   {
-   "time": "আজ",
-   "text": "Weekly off — plant-এর plan আজ নেই, শনিবার থেকে শুরু।"
+   "time": "08:00",
+   "text": "Diary plan টিমের সামনে + \"GM update: হ্যাঁ/না\" সিদ্ধান্ত।"
   },
   {
-   "time": "শনি 08:00",
-   "text": "Ridoy-র কাছ থেকে আগের মাসের total other + MBR performance report-এর format নাও — 31 Dec month-end mail-এর প্রস্তুতি এখান থেকেই।"
+   "time": "09:00",
+   "text": "Ridoy-র কাছ থেকে আগের মাসের month-end report format নাও — 31 তারিখের আগে draft ready রাখতে হবে।"
   },
   {
-   "time": "শনি",
-   "text": "একটা কাজ শেষ হওয়ার সময় checklist ধরে closing monitoring নিজে করো, team-কে এক লাইনে কারণটা বুঝিয়ে দাও।"
+   "time": "11:00",
+   "text": "TMP train অনুযায়ী permeate flow সহ — historical graph-এর data।"
+  },
+  {
+   "time": "14:00",
+   "text": "Log check এক round-এ: blower ampere, whiteboard, TMP। একটা কাজের closing time-এ checklist ধরে monitoring করো।"
+  },
+  {
+   "time": "16:30",
+   "text": "Plan update + কালকের main work diary-তে।"
   }
  ],
- "dateLabel": "Friday, 25 December 2026"
+ "dateLabel": "Saturday, 26 December 2026"
 }
