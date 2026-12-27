@@ -44,6 +44,10 @@
     {
      "done": false,
      "text": "24 Dec: নিজের নীতি — প্রতিটা কাজ শেষ হওয়ার সময় ঠিকঠাক monitoring করলেই performance অনেক ভালো হবে; checklist বানানো হলো"
+    },
+    {
+     "done": false,
+     "text": "26 Dec: সকালে নিজে থেকে আজকের কাজ গুছিয়ে update চাইলে — সকালের plan চাওয়াটা অভ্যাস হচ্ছে"
     }
    ]
   },
@@ -52,26 +56,26 @@
    "items": [
     {
      "done": false,
-     "text": "08:00 diary plan + GM update-এর সিদ্ধান্ত (হ্যাঁ/না) সকালেই"
+     "text": "08:00 Diary plan টিমের সামনে + \"GM update: হ্যাঁ/না\" সিদ্ধান্ত সকালেই।"
     },
     {
      "done": false,
-     "text": "Ridoy-র কাছ থেকে আগের মাসের report format — month-end-এর data checklist মিলিয়ে নাও"
+     "text": "09:30 Month-end draft-এর কাঠামো: total other + MBR report-এর প্রতিটা data কোন log থেকে আসবে, list টা diary-তে লিখো।"
     },
     {
      "done": false,
-     "text": "TMP train অনুযায়ী, permeate flow সহ — শুক্রবারের gap log-এ ঠিকঠাক লেখা আছে কিনা দেখো"
+     "text": "11:00 TMP train অনুযায়ী permeate flow সহ — historical graph-এর data।"
     },
     {
      "done": false,
-     "text": "একটা কাজের closing time-এ checklist monitoring — নিজের নীতির প্রথম প্রয়োগ"
+     "text": "14:00 Log check এক round-এ: blower ampere, whiteboard, TMP। একটা কাজের closing time-এ checklist ধরে monitoring।"
     },
     {
      "done": false,
-     "text": "16:30 দিনের update + রবিবারের main কাজ diary-তে"
+     "text": "16:30 Plan update + সোমবারের main work diary-তে।"
     }
    ],
-   "title": "Saturday — First Work"
+   "title": "Sunday — Main Work"
   },
   {
    "id": "gm-points",
@@ -214,10 +218,10 @@
    "title": "শোনা বেশি, বলা কম"
   }
  ],
- "updated": "2026-12-25 (weekly off)",
+ "updated": "2026-12-27",
  "focus": {
-  "title": "আজকের প্রমাণ: নিজের idea নিজে implement",
-  "text": "তোমার দুইটা idea আজ কাজে লাগাও — month-end report-এর format আগেই সংগ্রহ, আর একটা কাজের closing time-এ checklist monitoring।"
+  "title": "আজকের প্রমাণ: month-end-এর কাঠামো আজই",
+  "text": "31 তারিখ বৃহস্পতিবার GM Sir-কে দুইটা report mail — আজ শুধু কাঠামো দাঁড় করাও: কোন data কোন log থেকে আসবে। শেষ দিনে শুধু সংখ্যা বসবে।"
  },
  "smartAnalysis": {
   "topic": "Life Analysis: জ্ঞান আছে, চাপে recall আটকায়",
@@ -265,16 +269,22 @@
    "date": "2026-12-25",
    "title": "কাজ শেষ মানেই closing check",
    "text": "উদাহরণ: 24 Dec তুমি নিজেই বললে — প্রতিটা কাজ শেষ হওয়ার সময় ঠিকঠাক monitoring করতে পারলে performance অনেক ভালো হবে, তারপর সব কাজের checklist চাইলে। Analysis: এটা শুধু plant-এর নিয়ম না, এটাই তোমার manager হিসেবে পরিচয় — কাজ বুঝিয়ে দেওয়া তোমার strength, closing check যোগ হলে team বুঝবে তুমি শেষ পর্যন্ত দেখো। Practice: শনিবার একটা কাজ বেছে শেষ হওয়ার সময় checklist ধরে নিজে verify করো, আর team-কে এক লাইনে বলো: 'কাজ শেষ মানে check শেষ — এভাবেই performance বাড়ে।'"
+  },
+  {
+   "id": "idea-to-evidence",
+   "date": "2026-12-27",
+   "title": "Idea বলা শেষ, এখন প্রমাণ",
+   "text": "উদাহরণ: 24 Dec তুমি দুইটা idea বললে — month-end report আগেই গোছানো, আর কাজের closing time-এ monitoring। 25 Dec বললে এই idea গুলোই সবচেয়ে important, implement করতে মনে করিয়ে দিতে হবে। Analysis: idea তোমার মাথায় পরিষ্কার, ঝুঁকি শুধু একটাই — duty-র চাপে সেটা কথাতেই থেকে যাওয়া। Practice: আজ একটা কাজের closing check শেষে diary-তে এক লাইন লিখো — কোন কাজ, কী check করলে, কী পেলে। এই এক লাইনই তোমার idea-র প্রমাণ, আর month-end report-এও কাজে লাগবে।"
   }
  ],
  "todayTasks": [
   {
    "time": "08:00",
-   "text": "Diary plan টিমের সামনে + \"GM update: হ্যাঁ/না\" সিদ্ধান্ত।"
+   "text": "Diary plan টিমের সামনে + \"GM update: হ্যাঁ/না\" সিদ্ধান্ত সকালেই।"
   },
   {
-   "time": "09:00",
-   "text": "Ridoy-র কাছ থেকে আগের মাসের month-end report format নাও — 31 তারিখের আগে draft ready রাখতে হবে।"
+   "time": "09:30",
+   "text": "Month-end draft-এর কাঠামো: total other + MBR report-এর প্রতিটা data কোন log থেকে আসবে, list টা diary-তে লিখো।"
   },
   {
    "time": "11:00",
@@ -282,12 +292,12 @@
   },
   {
    "time": "14:00",
-   "text": "Log check এক round-এ: blower ampere, whiteboard, TMP। একটা কাজের closing time-এ checklist ধরে monitoring করো।"
+   "text": "Log check এক round-এ: blower ampere, whiteboard, TMP। একটা কাজের closing time-এ checklist ধরে monitoring।"
   },
   {
    "time": "16:30",
-   "text": "Plan update + কালকের main work diary-তে।"
+   "text": "Plan update + সোমবারের main work diary-তে।"
   }
  ],
- "dateLabel": "Saturday, 26 December 2026"
+ "dateLabel": "Sunday, 27 December 2026"
 }
