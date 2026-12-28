@@ -48,6 +48,14 @@
     {
      "done": false,
      "text": "26 Dec: সকালে নিজে থেকে আজকের কাজ গুছিয়ে update চাইলে — সকালের plan চাওয়াটা অভ্যাস হচ্ছে"
+    },
+    {
+     "done": false,
+     "text": "27 Dec: নিজের idea — এক মাস পরে Ehsanul Sir-এর মাধ্যমে GM/DGM Sir দের সামনে presentation: improvement area, lackings, সমস্যাগুলো"
+    },
+    {
+     "done": false,
+     "text": "27 Dec: এই মাসের বেতন থেকে 20K টাকা আলাদা রাখার চেষ্টা — নিজের সিদ্ধান্ত"
     }
    ]
   },
@@ -60,7 +68,7 @@
     },
     {
      "done": false,
-     "text": "09:30 Month-end draft-এর কাঠামো: total other + MBR report-এর প্রতিটা data কোন log থেকে আসবে, list টা diary-তে লিখো।"
+     "text": "09:30 Month-end draft-এ 27 তারিখ পর্যন্ত সংখ্যা বসাও — total other + MBR, দুইটাই। যেটা মিলছে না, diary-তে mark করে রাখো।"
     },
     {
      "done": false,
@@ -68,14 +76,14 @@
     },
     {
      "done": false,
-     "text": "14:00 Log check এক round-এ: blower ampere, whiteboard, TMP। একটা কাজের closing time-এ checklist ধরে monitoring।"
+     "text": "14:00 Log check এক round-এ + একটা কাজের closing time-এ checklist monitoring।"
     },
     {
      "done": false,
-     "text": "16:30 Plan update + সোমবারের main work diary-তে।"
+     "text": "16:30 Plan update + diary-তে আজকের একটা improvement/lacking point — জানুয়ারির presentation-এর কাঁচামাল।"
     }
    ],
-   "title": "Sunday — Main Work"
+   "title": "Monday — Main Work"
   },
   {
    "id": "gm-points",
@@ -171,6 +179,14 @@
     {
      "done": false,
      "text": "কাজ শেষ হওয়ার সময় monitoring — maintenance হোক operation হোক, closing check ছাড়া কাজ শেষ না"
+    },
+    {
+     "done": false,
+     "text": "প্রতিদিন diary-তে একটা improvement/lacking point — জানুয়ারির presentation recall দিয়ে না, প্রমাণ দিয়ে হবে"
+    },
+    {
+     "done": false,
+     "text": "বেতন ঢুকলেই আগে 20K আলাদা — খরচের পরে বাঁচানোর চেষ্টা না"
     }
    ],
    "title": "My Decisions"
@@ -218,30 +234,30 @@
    "title": "শোনা বেশি, বলা কম"
   }
  ],
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "focus": {
-  "title": "আজকের প্রমাণ: month-end-এর কাঠামো আজই",
-  "text": "31 তারিখ বৃহস্পতিবার GM Sir-কে দুইটা report mail — আজ শুধু কাঠামো দাঁড় করাও: কোন data কোন log থেকে আসবে। শেষ দিনে শুধু সংখ্যা বসবে।"
+  "title": "আজকের প্রমাণ: draft-এ সংখ্যা, diary-তে একটা point",
+  "text": "31 তারিখ বৃহস্পতিবার GM Sir-কে দুইটা report mail। আজ draft-এ 27 তারিখ পর্যন্ত সংখ্যা বসাও — বুধবার শুধু check, বৃহস্পতিবার শুধু mail। আর জানুয়ারির presentation-এর জন্য আজ থেকে প্রতিদিন diary-তে একটা improvement/lacking point।"
  },
  "smartAnalysis": {
-  "topic": "Life Analysis: জ্ঞান আছে, চাপে recall আটকায়",
-  "intro": "22 Dec তুমি GM Sir-এর সাথে দুইবার update দিয়েছো — 21 Dec-এর দেরির ঠিক উল্টো। কিন্তু ভেতরে ঘাম হচ্ছিল, আগে দেখে যাওয়া কিছু data মনে পড়েনি। একই দিনে team-কে test-এর কারণ বুঝিয়ে দিতে পেরেছো, ওরা happy ছিল। Pattern পরিষ্কার: কাজ জানা আর team-কে বোঝানো তোমার strength; আটকায় শুধু স্যারের সামনে চাপের মুহূর্তে সংখ্যা মনে করা।",
+  "topic": "Life Analysis: বড় presentation-এর কাঁচামাল প্রতিদিনের এক লাইন",
+  "intro": "27 Dec তুমি নিজে idea দিলে — এক মাস পরে Ehsanul Sir-এর মাধ্যমে GM/DGM Sir দের সামনে improvement আর lackings নিয়ে presentation। একই সন্ধ্যায় saving-এর target-ও নিজে ঠিক করলে: 20K। দুইটারই ঝুঁকি এক: শেষ মুহূর্তে মনে করে বসা। তুমি নিজেই জানো চাপে recall আটকায় — তাই দুইটাই আগেই সরিয়ে রাখতে হবে, মনে রাখার উপর ছাড়া যাবে না।",
   "suggestions": [
    {
     "title": "আসল কারণ",
-    "text": "সমস্যা জ্ঞান না, recall। Data accuracy তোমার সবচেয়ে বড় value বলেই ভুল বলার ভয়ে চাপ আরও বাড়ে।"
+    "text": "জানুয়ারিতে বসে গত এক মাসের সমস্যা মনে করা কঠিন, আর মনে পড়লেও তারিখ-সংখ্যা থাকবে না। স্যারেরা প্রমাণ দেখলেই বিশ্বাস করেন।"
    },
    {
     "title": "আজকের নিয়ম",
-    "text": "GM-এর কাছে যাওয়ার আগে key number notebook-এ লিখে নাও। মুখস্থ না — কাগজ থেকে দেখে বলা।"
+    "text": "16:30-তে diary-তে এক লাইন: আজ কোথায় lacking দেখলে বা কী improve করা যায়, সংখ্যা থাকলে সংখ্যাসহ। একটাই, বেশি না।"
    },
    {
     "title": "কেন এটা smart দেখাবে",
-    "text": "Notebook দেখে সংখ্যা বলা মানে prepared manager। অনুমান করে বলার চেয়ে এটা অনেক বেশি বিশ্বাসযোগ্য।"
+    "text": "মাঝ-জানুয়ারিতে তোমার হাতে ~15টা dated point থাকবে। Presentation তখন মতামত না, record থেকে বলা কথা।"
    },
    {
     "title": "Practice",
-    "text": "যাওয়ার আগে একবার ধীরে বলো: 'Sir, আজকের update টা সংখ্যা দিয়ে বলছি—' তারপর notebook দেখে একটাই point।"
+    "text": "আজকের point টা আমাকে voice-এ বলো — আমি life log-এ তুলে রাখব, presentation-এর সময় সাজিয়ে দেব।"
    }
   ]
  },
@@ -275,6 +291,12 @@
    "date": "2026-12-27",
    "title": "Idea বলা শেষ, এখন প্রমাণ",
    "text": "উদাহরণ: 24 Dec তুমি দুইটা idea বললে — month-end report আগেই গোছানো, আর কাজের closing time-এ monitoring। 25 Dec বললে এই idea গুলোই সবচেয়ে important, implement করতে মনে করিয়ে দিতে হবে। Analysis: idea তোমার মাথায় পরিষ্কার, ঝুঁকি শুধু একটাই — duty-র চাপে সেটা কথাতেই থেকে যাওয়া। Practice: আজ একটা কাজের closing check শেষে diary-তে এক লাইন লিখো — কোন কাজ, কী check করলে, কী পেলে। এই এক লাইনই তোমার idea-র প্রমাণ, আর month-end report-এও কাজে লাগবে।"
+  },
+  {
+   "id": "presentation-evidence-diary",
+   "date": "2026-12-28",
+   "title": "Presentation-এর প্রমাণ প্রতিদিন এক লাইন",
+   "text": "উদাহরণ: 27 Dec তুমি বললে এক মাস পরে Ehsanul Sir-এর মাধ্যমে GM/DGM Sir দের সামনে improvement আর lackings নিয়ে presentation করবে। Analysis: জানুয়ারিতে বসে এক মাসের সমস্যা মনে করতে গেলে তারিখ আর সংখ্যা হারিয়ে যাবে — আর চাপে recall আটকানো তোমার জানা pattern। Practice: আজ থেকে 16:30-তে diary-তে একটাই point লিখো — আজ কোথায় lacking দেখলে, সংখ্যা থাকলে সংখ্যাসহ। মাঝ-জানুয়ারিতে ~15টা dated point হাতে থাকবে; আমাকে voice-এ বললেই life log-এ তুলে রাখব।"
   }
  ],
  "todayTasks": [
@@ -284,7 +306,7 @@
   },
   {
    "time": "09:30",
-   "text": "Month-end draft-এর কাঠামো: total other + MBR report-এর প্রতিটা data কোন log থেকে আসবে, list টা diary-তে লিখো।"
+   "text": "Month-end draft-এ 27 তারিখ পর্যন্ত সংখ্যা বসাও — total other + MBR, দুইটাই। যেটা মিলছে না, diary-তে mark করে রাখো।"
   },
   {
    "time": "11:00",
@@ -292,12 +314,12 @@
   },
   {
    "time": "14:00",
-   "text": "Log check এক round-এ: blower ampere, whiteboard, TMP। একটা কাজের closing time-এ checklist ধরে monitoring।"
+   "text": "Log check এক round-এ + একটা কাজের closing time-এ checklist monitoring।"
   },
   {
    "time": "16:30",
-   "text": "Plan update + সোমবারের main work diary-তে।"
+   "text": "Plan update + diary-তে আজকের একটা improvement/lacking point — জানুয়ারির presentation-এর কাঁচামাল।"
   }
  ],
- "dateLabel": "Sunday, 27 December 2026"
+ "dateLabel": "Monday, 28 December 2026"
 }
