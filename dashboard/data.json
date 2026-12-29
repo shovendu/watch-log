@@ -68,7 +68,7 @@
     },
     {
      "done": false,
-     "text": "09:30 Month-end draft-এ 27 তারিখ পর্যন্ত সংখ্যা বসাও — total other + MBR, দুইটাই। যেটা মিলছে না, diary-তে mark করে রাখো।"
+     "text": "09:30 Month-end draft দুইটাই শেষ করো — total other + MBR। Missing সংখ্যা diary-তে list করে Ridoy-কে দাও, নিজে আটকে থেকো না।"
     },
     {
      "done": false,
@@ -80,10 +80,10 @@
     },
     {
      "done": false,
-     "text": "16:30 Plan update + diary-তে আজকের একটা improvement/lacking point — জানুয়ারির presentation-এর কাঁচামাল।"
+     "text": "16:30 Diary-তে আজকের একটা improvement/lacking point + বুধবারের check list এক লাইনে।"
     }
    ],
-   "title": "Monday — Main Work"
+   "title": "Tuesday — Main Work"
   },
   {
    "id": "gm-points",
@@ -234,30 +234,30 @@
    "title": "শোনা বেশি, বলা কম"
   }
  ],
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "focus": {
-  "title": "আজকের প্রমাণ: draft-এ সংখ্যা, diary-তে একটা point",
-  "text": "31 তারিখ বৃহস্পতিবার GM Sir-কে দুইটা report mail। আজ draft-এ 27 তারিখ পর্যন্ত সংখ্যা বসাও — বুধবার শুধু check, বৃহস্পতিবার শুধু mail। আর জানুয়ারির presentation-এর জন্য আজ থেকে প্রতিদিন diary-তে একটা improvement/lacking point।"
+  "title": "আজকের প্রমাণ: draft শেষ, শুধু missing list বাকি",
+  "text": "31 তারিখ বৃহস্পতিবার GM Sir-কে দুইটা report mail। আজ month-end draft দুইটাই শেষ করো — যেই সংখ্যা মিলবে না, সেটা নিয়ে বসে থেকো না, diary-তে missing list করে Ridoy-কে দিয়ে দাও। বুধবার শুধু check, বৃহস্পতিবার শুধু শেষ data বসিয়ে mail।"
  },
  "smartAnalysis": {
-  "topic": "Life Analysis: বড় presentation-এর কাঁচামাল প্রতিদিনের এক লাইন",
-  "intro": "27 Dec তুমি নিজে idea দিলে — এক মাস পরে Ehsanul Sir-এর মাধ্যমে GM/DGM Sir দের সামনে improvement আর lackings নিয়ে presentation। একই সন্ধ্যায় saving-এর target-ও নিজে ঠিক করলে: 20K। দুইটারই ঝুঁকি এক: শেষ মুহূর্তে মনে করে বসা। তুমি নিজেই জানো চাপে recall আটকায় — তাই দুইটাই আগেই সরিয়ে রাখতে হবে, মনে রাখার উপর ছাড়া যাবে না।",
+  "topic": "Life Analysis: draft-এরও closing check লাগে",
+  "intro": "24 Dec তুমি নিজেই নীতি ঠিক করলে — কাজ শেষ হওয়ার সময় monitoring করলেই performance বাড়ে। Month-end report-ও একটা কাজ: 31 তারিখে mail পাঠানোর মুহূর্তে check করলে ভুল ধরা পড়লেও ঠিক করার সময় থাকবে না। তাই closing check টা বুধবারে, mail বৃহস্পতিবারে।",
   "suggestions": [
    {
-    "title": "আসল কারণ",
-    "text": "জানুয়ারিতে বসে গত এক মাসের সমস্যা মনে করা কঠিন, আর মনে পড়লেও তারিখ-সংখ্যা থাকবে না। স্যারেরা প্রমাণ দেখলেই বিশ্বাস করেন।"
+    "title": "আসল ঝুঁকি",
+    "text": "Missing সংখ্যার জন্য draft আটকে থাকা। একটা সংখ্যা না মিললে পুরো report থেমে যায়, শেষ দিনে চাপ বাড়ে — আর চাপে তোমার recall আটকায়, জ্ঞান না।"
    },
    {
     "title": "আজকের নিয়ম",
-    "text": "16:30-তে diary-তে এক লাইন: আজ কোথায় lacking দেখলে বা কী improve করা যায়, সংখ্যা থাকলে সংখ্যাসহ। একটাই, বেশি না।"
+    "text": "যা মিলছে বসাও, যা মিলছে না diary-তে missing list করে Ridoy-কে দাও। Draft আজই শেষ — সংখ্যা পরে আসবে।"
    },
    {
     "title": "কেন এটা smart দেখাবে",
-    "text": "মাঝ-জানুয়ারিতে তোমার হাতে ~15টা dated point থাকবে। Presentation তখন মতামত না, record থেকে বলা কথা।"
+    "text": "বুধবার তুমি শুধু check করবে, বৃহস্পতিবার শুধু mail। শেষ দিনে তাড়াহুড়ো না থাকাটাই GM Sir-এর কাছে organized দেখায়।"
    },
    {
     "title": "Practice",
-    "text": "আজকের point টা আমাকে voice-এ বলো — আমি life log-এ তুলে রাখব, presentation-এর সময় সাজিয়ে দেব।"
+    "text": "Missing list টা voice-এ আমাকে বলো — আমি life log-এ তুলে রাখব, বুধবার check-এর সময় মিলিয়ে দেব।"
    }
   ]
  },
@@ -297,6 +297,12 @@
    "date": "2026-12-28",
    "title": "Presentation-এর প্রমাণ প্রতিদিন এক লাইন",
    "text": "উদাহরণ: 27 Dec তুমি বললে এক মাস পরে Ehsanul Sir-এর মাধ্যমে GM/DGM Sir দের সামনে improvement আর lackings নিয়ে presentation করবে। Analysis: জানুয়ারিতে বসে এক মাসের সমস্যা মনে করতে গেলে তারিখ আর সংখ্যা হারিয়ে যাবে — আর চাপে recall আটকানো তোমার জানা pattern। Practice: আজ থেকে 16:30-তে diary-তে একটাই point লিখো — আজ কোথায় lacking দেখলে, সংখ্যা থাকলে সংখ্যাসহ। মাঝ-জানুয়ারিতে ~15টা dated point হাতে থাকবে; আমাকে voice-এ বললেই life log-এ তুলে রাখব।"
+  },
+  {
+   "id": "draft-closing-check",
+   "date": "2026-12-29",
+   "title": "Draft শেষ মানেই missing list",
+   "text": "উদাহরণ: 24 Dec তুমি বললে কাজের closing time-এ monitoring-ই performance বাড়ায়। Analysis: report-এর ক্ষেত্রে closing হলো বুধবারের check, বৃহস্পতিবারের mail না। Practice: আজ draft শেষ করে missing সংখ্যার list Ridoy-কে দাও, আর diary-তে লিখো বুধবার কী check করবে।"
   }
  ],
  "todayTasks": [
@@ -306,7 +312,7 @@
   },
   {
    "time": "09:30",
-   "text": "Month-end draft-এ 27 তারিখ পর্যন্ত সংখ্যা বসাও — total other + MBR, দুইটাই। যেটা মিলছে না, diary-তে mark করে রাখো।"
+   "text": "Month-end draft দুইটাই শেষ করো — total other + MBR। Missing সংখ্যা diary-তে list করে Ridoy-কে দাও, নিজে আটকে থেকো না।"
   },
   {
    "time": "11:00",
@@ -318,8 +324,8 @@
   },
   {
    "time": "16:30",
-   "text": "Plan update + diary-তে আজকের একটা improvement/lacking point — জানুয়ারির presentation-এর কাঁচামাল।"
+   "text": "Diary-তে আজকের একটা improvement/lacking point + বুধবারের check list এক লাইনে।"
   }
  ],
- "dateLabel": "Monday, 28 December 2026"
+ "dateLabel": "Tuesday, 29 December 2026"
 }
