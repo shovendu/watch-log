@@ -56,6 +56,10 @@
     {
      "done": false,
      "text": "27 Dec: এই মাসের বেতন থেকে 20K টাকা আলাদা রাখার চেষ্টা — নিজের সিদ্ধান্ত"
+    },
+    {
+     "done": false,
+     "text": "29 Dec: নিজের idea — development report: lab গুছানো (equipment + procedure arrangement), একইভাবে total ETP, report আর before/after picture সহ"
     }
    ]
   },
@@ -68,7 +72,7 @@
     },
     {
      "done": false,
-     "text": "09:30 Month-end draft দুইটাই শেষ করো — total other + MBR। Missing সংখ্যা diary-তে list করে Ridoy-কে দাও, নিজে আটকে থেকো না।"
+     "text": "09:30 Month-end draft দুইটা শুধু check — প্রতিটা সংখ্যা source log-এর সাথে মিলাও। যা এখনো বাকি, missing list ধরে Ridoy-র কাছ থেকে আজই নাও; বৃহস্পতিবারে নতুন খোঁজ না।"
     },
     {
      "done": false,
@@ -76,14 +80,14 @@
     },
     {
      "done": false,
-     "text": "14:00 Log check এক round-এ + একটা কাজের closing time-এ checklist monitoring।"
+     "text": "14:00 Lab-এর পরের area গোছানোর আগে before picture তোলো (একই angle-এ পরে after) + একটা কাজের closing time-এ checklist monitoring।"
     },
     {
      "done": false,
-     "text": "16:30 Diary-তে আজকের একটা improvement/lacking point + বুধবারের check list এক লাইনে।"
+     "text": "16:30 Diary-তে আজকের একটা improvement/lacking point + বৃহস্পতিবারের mail-এর recipient আর subject লিখে ready রাখো।"
     }
    ],
-   "title": "Tuesday — Main Work"
+   "title": "Wednesday — Main Work"
   },
   {
    "id": "gm-points",
@@ -187,6 +191,10 @@
     {
      "done": false,
      "text": "বেতন ঢুকলেই আগে 20K আলাদা — খরচের পরে বাঁচানোর চেষ্টা না"
+    },
+    {
+     "done": false,
+     "text": "Development report: প্রতিটা area গুছানোর আগে before picture, পরে একই angle-এ after — প্রমাণ ছাড়া development দেখানো যায় না"
     }
    ],
    "title": "My Decisions"
@@ -234,30 +242,30 @@
    "title": "শোনা বেশি, বলা কম"
   }
  ],
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "focus": {
-  "title": "আজকের প্রমাণ: draft শেষ, শুধু missing list বাকি",
-  "text": "31 তারিখ বৃহস্পতিবার GM Sir-কে দুইটা report mail। আজ month-end draft দুইটাই শেষ করো — যেই সংখ্যা মিলবে না, সেটা নিয়ে বসে থেকো না, diary-তে missing list করে Ridoy-কে দিয়ে দাও। বুধবার শুধু check, বৃহস্পতিবার শুধু শেষ data বসিয়ে mail।"
+  "title": "আজ check, কাল শুধু mail",
+  "text": "বৃহস্পতিবার 31 তারিখ GM Sir-কে দুইটা report mail। আজ বুধবার শুধু check — সংখ্যা source log-এর সাথে মিলাও, missing যা আছে আজই Ridoy-র কাছ থেকে নাও। কাল শুধু শেষ data বসিয়ে mail, নতুন খোঁজ না।"
  },
  "smartAnalysis": {
-  "topic": "Life Analysis: draft-এরও closing check লাগে",
-  "intro": "24 Dec তুমি নিজেই নীতি ঠিক করলে — কাজ শেষ হওয়ার সময় monitoring করলেই performance বাড়ে। Month-end report-ও একটা কাজ: 31 তারিখে mail পাঠানোর মুহূর্তে check করলে ভুল ধরা পড়লেও ঠিক করার সময় থাকবে না। তাই closing check টা বুধবারে, mail বৃহস্পতিবারে।",
+  "topic": "Life Analysis: development report মানেই প্রমাণের chain",
+  "intro": "27 Dec তুমি presentation-এর idea বললে, 29 Dec বললে development report — lab গুছিয়ে total ETP একইভাবে, before/after picture সহ। দুইটা আসলে একই জিনিস: জানুয়ারিতে স্যারদের সামনে তুমি দাবি করবে না, প্রমাণ দেখাবে। সেই প্রমাণের সবচেয়ে দুর্বল জায়গা একটাই — before picture, যেটা গোছানোর পরে আর তোলা যায় না।",
   "suggestions": [
    {
     "title": "আসল ঝুঁকি",
-    "text": "Missing সংখ্যার জন্য draft আটকে থাকা। একটা সংখ্যা না মিললে পুরো report থেমে যায়, শেষ দিনে চাপ বাড়ে — আর চাপে তোমার recall আটকায়, জ্ঞান না।"
+    "text": "আগে গুছিয়ে ফেলা, পরে ছবি তোলা। After ছবি যত সুন্দরই হোক, before না থাকলে স্যার বুঝবেন না কী বদলালো — development তখন শুধু কথায় থাকে।"
    },
    {
     "title": "আজকের নিয়ম",
-    "text": "যা মিলছে বসাও, যা মিলছে না diary-তে missing list করে Ridoy-কে দাও। Draft আজই শেষ — সংখ্যা পরে আসবে।"
+    "text": "Lab-এর যে area-ই ধরো, হাত দেওয়ার আগে একটা before ছবি। Angle টা মনে রাখো যাতে after ছবি একই জায়গা থেকে তোলা যায়।"
    },
    {
     "title": "কেন এটা smart দেখাবে",
-    "text": "বুধবার তুমি শুধু check করবে, বৃহস্পতিবার শুধু mail। শেষ দিনে তাড়াহুড়ো না থাকাটাই GM Sir-এর কাছে organized দেখায়।"
+    "text": "5S auditor হিসেবে তোমার চোখই তোমার পরিচয়। Dated before/after জোড়া থাকলে presentation-এ তুমি ব্যাখ্যা কম করবে, ছবি নিজেই কথা বলবে।"
    },
    {
     "title": "Practice",
-    "text": "Missing list টা voice-এ আমাকে বলো — আমি life log-এ তুলে রাখব, বুধবার check-এর সময় মিলিয়ে দেব।"
+    "text": "আজ একটা area-র before ছবি তুলে diary-তে এক লাইন লিখো — কোন area, কী অবস্থা পেলে। এই লাইনটাই report-এর প্রথম entry।"
    }
   ]
  },
@@ -303,29 +311,35 @@
    "date": "2026-12-29",
    "title": "Draft শেষ মানেই missing list",
    "text": "উদাহরণ: 24 Dec তুমি বললে কাজের closing time-এ monitoring-ই performance বাড়ায়। Analysis: report-এর ক্ষেত্রে closing হলো বুধবারের check, বৃহস্পতিবারের mail না। Practice: আজ draft শেষ করে missing সংখ্যার list Ridoy-কে দাও, আর diary-তে লিখো বুধবার কী check করবে।"
+  },
+  {
+   "id": "before-picture-proof",
+   "date": "2026-12-30",
+   "title": "গোছানোর আগে ছবি, নইলে প্রমাণ নেই",
+   "text": "উদাহরণ: 29 Dec তুমি বললে lab গুছাচ্ছো — equipment arrangement, procedure arrangement — আর total ETP একইভাবে গুছাতে হবে, report আর before/after picture সহ। Analysis: 27 Dec-এর presentation idea-র সাথে এটা মিলে যায়; দুই জায়গাতেই তোমার শক্তি হবে প্রমাণ, কিন্তু before ছবি একবার মিস হলে সেটা আর ফেরত আসে না। Practice: আজ lab-এর পরের area-তে হাত দেওয়ার আগে before ছবি তোলো, diary-তে area-র নাম আর অবস্থা এক লাইনে লিখো।"
   }
  ],
  "todayTasks": [
   {
    "time": "08:00",
-   "text": "Diary plan টিমের সামনে + \"GM update: হ্যাঁ/না\" সিদ্ধান্ত সকালেই।"
+   "text": "08:00 Diary plan টিমের সামনে + \"GM update: হ্যাঁ/না\" সিদ্ধান্ত সকালেই।"
   },
   {
    "time": "09:30",
-   "text": "Month-end draft দুইটাই শেষ করো — total other + MBR। Missing সংখ্যা diary-তে list করে Ridoy-কে দাও, নিজে আটকে থেকো না।"
+   "text": "09:30 Month-end draft দুইটা শুধু check — সংখ্যা source log-এর সাথে মিলাও, missing আজই Ridoy-র কাছ থেকে নাও।"
   },
   {
    "time": "11:00",
-   "text": "TMP train অনুযায়ী permeate flow সহ — historical graph-এর data।"
+   "text": "11:00 TMP train অনুযায়ী permeate flow সহ।"
   },
   {
    "time": "14:00",
-   "text": "Log check এক round-এ + একটা কাজের closing time-এ checklist monitoring।"
+   "text": "14:00 Lab-এর পরের area গোছানোর আগে before picture + একটা কাজের closing checklist monitoring।"
   },
   {
    "time": "16:30",
-   "text": "Diary-তে আজকের একটা improvement/lacking point + বুধবারের check list এক লাইনে।"
+   "text": "16:30 Diary-তে আজকের একটা improvement/lacking point + বৃহস্পতিবারের mail recipient/subject ready।"
   }
  ],
- "dateLabel": "Tuesday, 29 December 2026"
+ "dateLabel": "Wednesday, 30 December 2026"
 }
