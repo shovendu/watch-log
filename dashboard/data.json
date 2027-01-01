@@ -68,30 +68,14 @@
    "items": [
     {
      "done": false,
-     "text": "08:00 Diary plan টিমের সামনে + \"GM update: হ্যাঁ/না\" সকালেই — mail পাঠানোর পর এক লাইনে জানানোই আজকের update।"
+     "text": "আজ rest — office-এর কাজ টেনে আনা না।"
     },
     {
      "done": false,
-     "text": "09:30 Draft দুইটায় শেষ data বসাও, তারপর শুধু closing check: প্রতিটা সংখ্যা source log-এর সাথে মিলেছে কিনা, attachment দুইটা ঠিক ফাইল কিনা। নতুন হিসাব শুরু না।"
-    },
-    {
-     "done": false,
-     "text": "11:00 Mail পাঠাও — subject-এ মাস আর report-এর নাম পরিষ্কার, body ছোট। পাঠানোর আগে recipient আর attachment একবার চোখে দেখো।"
-    },
-    {
-     "done": false,
-     "text": "11:30 Notebook হাতে GM Sir-কে এক লাইনে জানাও (mail পাঠানোর পরেই): \"Sir, December-এর total other performance আর MBR performance report mail করে দিয়েছি।\" এর বেশি ব্যাখ্যা না, স্যার জিজ্ঞেস করলে সংখ্যা notebook দেখে বলো।"
-    },
-    {
-     "done": false,
-     "text": "14:00 Lab-এর পরের area গোছানোর আগে before picture + একটা কাজের closing checklist monitoring।"
-    },
-    {
-     "done": false,
-     "text": "16:30 Diary-তে আজকের একটা improvement/lacking point + mail-এর copy/তারিখ লিখে রাখো। শুক্রবার off — শনিবারের প্রথম কাজটা এক লাইনে লিখে বের হও।"
+     "text": "সন্ধ্যায় শুধু শনিবারের প্রথম কাজটা diary-তে এক লাইন।"
     }
    ],
-   "title": "Thursday — Main Work"
+   "title": "Friday — Weekly Off"
   },
   {
    "id": "gm-points",
@@ -246,30 +230,22 @@
    "title": "শোনা বেশি, বলা কম"
   }
  ],
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "focus": {
-  "title": "আজ শুধু mail — নতুন খোঁজ না",
-  "text": "বৃহস্পতিবার 31 তারিখ: GM Sir-কে total other performance + MBR performance report mail। শেষ data বসাও, attachment দুইটা check করো, দুপুরের আগেই mail — তারপর অফিস আওয়ারে এক লাইনে জানাও। শুক্রবার weekly off।"
+  "title": "আজ weekly off — শুভ নববর্ষ",
+  "text": "আজ কোনো office task না। সন্ধ্যায় শুধু শনিবারের প্রথম কাজটা diary-তে এক লাইনে লিখে রাখো।"
  },
  "smartAnalysis": {
-  "topic": "Life Analysis: mail পাঠানোই closing না",
-  "intro": "24 Dec তুমি নিজেই বলেছিলে — কাজ শেষ হওয়ার সময় ঠিকঠাক monitoring করলেই performance বাড়ে। Month-end mail-এর ক্ষেত্রে closing তিন ধাপে: সংখ্যা source log-এর সাথে মিলানো, attachment ঠিক আছে কিনা দেখা, আর mail-এর পর স্যারকে এক লাইনে জানানো। একটা ধাপ বাদ গেলে report পৌঁছালেও তার ওজন কমে।",
+  "topic": "Life Analysis: off মানে সত্যিই off",
+  "intro": "December-এ Comfit-এ join করে প্রথম month-end পর্যন্ত গেলে। শুক্রবার তোমার weekly off — এই দিনটা কাজে ভরে ফেললে শনিবার থেকে আবার চাপ নিয়ে শুরু হবে। আজকের smart কাজ একটাই: সন্ধ্যায় শনিবারের প্রথম কাজটা লিখে মাথা খালি করা।",
   "suggestions": [
    {
-    "title": "আসল ঝুঁকি",
-    "text": "তাড়াহুড়োয় ভুল attachment বা পুরনো draft যাওয়া। Mail পাঠানোর আগের ২ মিনিটের check-ই এই ঝুঁকি শেষ করে।"
-   },
-   {
     "title": "আজকের নিয়ম",
-    "text": "11টায় mail, তারপর notebook হাতে এক লাইন। After-hours face দেখানো না — অফিস আওয়ারে কাজের update, তোমার নিজের সিদ্ধান্ত অনুযায়ী।"
+    "text": "Plan এক লাইন, তারপর বন্ধ। বাকি দিন পরিবার/নিজের সময়।"
    },
    {
-    "title": "কেন এটা smart দেখাবে",
-    "text": "December তোমার প্রথম Comfit month-end। সময়মতো, পরিষ্কার subject-এ report পৌঁছালে স্যারের কাছে তুমি 'যে মানুষটা closing পর্যন্ত দেখে' — এই পরিচয়টাই তৈরি হয়।"
-   },
-   {
-    "title": "Practice",
-    "text": "Mail পাঠানোর আগে একবার ধীরে বলো: 'Sir, December-এর total other performance আর MBR performance report mail করে দিয়েছি।' স্যারের সামনে ঠিক এটাই, এক লাইনে।"
+    "title": "কেন",
+    "text": "সিদ্ধান্ত সকালে নেওয়ার অভ্যাসটা শনিবারেও কাজ করবে — প্রথম কাজ ঠিক থাকলে সকালটা গোছানো শুরু হয়।"
    }
   ]
  },
@@ -327,33 +303,19 @@
    "date": "2026-12-31",
    "title": "Mail-এর closing check, তারপর এক লাইন",
    "text": "উদাহরণ: 24 Dec তুমি month-end mail-এর দায়িত্ব নিজে নোট করলে, একই দিন বললে কাজের closing monitoring-ই performance বাড়ায়। Analysis: আজ দুইটা মিলে যাচ্ছে — report-এর closing হলো সংখ্যা মিলানো + attachment check, আর স্যারকে জানানোটা তার শেষ ধাপ। Practice: 11টায় mail পাঠাও, 11:30-এ notebook হাতে গিয়ে এক লাইনে বলো mail করে দিয়েছো। সংখ্যা জিজ্ঞেস করলে notebook দেখে বলো, মুখে অনুমান না।"
+  },
+  {
+   "id": "friday-off-1jan",
+   "date": "2027-01-01",
+   "title": "Off-এর দিনে এক লাইনের plan",
+   "text": "উদাহরণ: 21 Dec GM update-এর সিদ্ধান্ত খোলা ছিল বলে কাজটা 17:24-এ গিয়ে পড়েছিল। Analysis: খোলা সিদ্ধান্ত মাথায় ঘোরে, off-এর দিনেও। Practice: আজ সন্ধ্যায় শনিবারের প্রথম কাজটা diary-তে এক লাইনে লিখো, তারপর আর plan ভেবো না।"
   }
  ],
  "todayTasks": [
   {
-   "time": "08:00",
-   "text": "08:00 Diary plan + GM update সিদ্ধান্ত সকালেই।"
-  },
-  {
-   "time": "09:30",
-   "text": "09:30 শেষ data বসিয়ে closing check — সংখ্যা আর attachment দুইটাই।"
-  },
-  {
-   "time": "11:00",
-   "text": "11:00 GM Sir-কে month-end mail দুইটা report সহ।"
-  },
-  {
-   "time": "11:30",
-   "text": "11:30 Notebook হাতে এক লাইনে জানাও, mail-এর পরেই।"
-  },
-  {
-   "time": "14:00",
-   "text": "14:00 Before picture নিয়ে lab-এর পরের area + closing monitoring।"
-  },
-  {
-   "time": "16:30",
-   "text": "16:30 Diary point + শনিবারের প্রথম কাজ লিখে রাখো।"
+   "time": "সন্ধ্যা",
+   "text": "শনিবারের প্রথম কাজ diary-তে এক লাইনে — সকালে ভাবতে হবে না।"
   }
  ],
- "dateLabel": "Thursday, 31 December 2026"
+ "dateLabel": "Friday, 1 January 2027"
 }
