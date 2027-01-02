@@ -60,6 +60,10 @@
     {
      "done": false,
      "text": "29 Dec: নিজের idea — development report: lab গুছানো (equipment + procedure arrangement), একইভাবে total ETP, report আর before/after picture সহ"
+    },
+    {
+     "done": false,
+     "text": "1 Jan: নিজের idea — বৃহস্পতিবার/শুক্রবার সকালে maintenance কাজের list group-এ দেওয়া; আজ প্রথম implementation"
     }
    ]
   },
@@ -68,14 +72,26 @@
    "items": [
     {
      "done": false,
-     "text": "আজ rest — office-এর কাজ টেনে আনা না।"
+     "text": "08:00 — Diary-তে top 3 + GM update: হ্যাঁ/না সিদ্ধান্ত। Team briefing-এ নতুন বছরের এক লাইন, তার বেশি না।"
     },
     {
      "done": false,
-     "text": "সন্ধ্যায় শুধু শনিবারের প্রথম কাজটা diary-তে এক লাইন।"
+     "text": "09:00 — ★ Maintenance list final করে group-এ দাও — কাজ + দায়িত্বের নাম, শেষে \"কাজ শেষ হলে group-এ জানাবেন।\""
+    },
+    {
+     "done": false,
+     "text": "11:00 — Lab-এর পরের area গোছানোর আগে before picture — development report-এর প্রমাণ।"
+    },
+    {
+     "done": false,
+     "text": "14:00 — Closing check এক round-এ: blower ampere log, whiteboard, maintenance কাজের অগ্রগতি।"
+    },
+    {
+     "done": false,
+     "text": "16:30 — Diary-তে কালকের প্রথম কাজ এক লাইনে, desk গুছিয়ে বের হও।"
     }
    ],
-   "title": "Friday — Weekly Off"
+   "title": "Saturday — First Duty of January"
   },
   {
    "id": "gm-points",
@@ -183,6 +199,10 @@
     {
      "done": false,
      "text": "Development report: প্রতিটা area গুছানোর আগে before picture, পরে একই angle-এ after — প্রমাণ ছাড়া development দেখানো যায় না"
+    },
+    {
+     "done": false,
+     "text": "Maintenance list বৃহস্পতিবার/শুক্রবার সকালে group-এ — কাজ + দায়িত্বের নাম, closing check সহ (1 Jan)"
     }
    ],
    "title": "My Decisions"
@@ -230,22 +250,26 @@
    "title": "শোনা বেশি, বলা কম"
   }
  ],
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "focus": {
-  "title": "আজ weekly off — শুভ নববর্ষ",
-  "text": "আজ কোনো office task না। সন্ধ্যায় শুধু শনিবারের প্রথম কাজটা diary-তে এক লাইনে লিখে রাখো।"
+  "title": "নতুন বছরের প্রথম duty — কথা কম, list পরিষ্কার",
+  "text": "আজকের প্রমাণ একটাই: maintenance list টা group-এ পরিষ্কারভাবে যাওয়া, কাজ + দায়িত্বের নাম সহ। বাকি সব এর পরে।"
  },
  "smartAnalysis": {
-  "topic": "Life Analysis: off মানে সত্যিই off",
-  "intro": "December-এ Comfit-এ join করে প্রথম month-end পর্যন্ত গেলে। শুক্রবার তোমার weekly off — এই দিনটা কাজে ভরে ফেললে শনিবার থেকে আবার চাপ নিয়ে শুরু হবে। আজকের smart কাজ একটাই: সন্ধ্যায় শনিবারের প্রথম কাজটা লিখে মাথা খালি করা।",
+  "topic": "Life Analysis: ছোট কথা, পরিষ্কার list",
+  "intro": "31 Dec রাতে team-এর New Year greeting তুমি নিজেই ছোট করে দুই sentence-এ নামালে, পরদিন maintenance list group-এ দেওয়ার idea টা বললে। দুইটাই একই pattern: কম কথা, পরিষ্কার নির্দেশ। আজ শনিবার, নতুন বছরের প্রথম duty — এই pattern টাই team-এর সামনে তোমার পরিচয় হবে।",
   "suggestions": [
    {
     "title": "আজকের নিয়ম",
-    "text": "Plan এক লাইন, তারপর বন্ধ। বাকি দিন পরিবার/নিজের সময়।"
+    "text": "Briefing-এ তিন লাইন: শুভেচ্ছা এক লাইন, আজকের main কাজ এক লাইন, maintenance list group-এ যাচ্ছে এক লাইন।"
    },
    {
     "title": "কেন",
-    "text": "সিদ্ধান্ত সকালে নেওয়ার অভ্যাসটা শনিবারেও কাজ করবে — প্রথম কাজ ঠিক থাকলে সকালটা গোছানো শুরু হয়।"
+    "text": "List পরিষ্কার হলে follow-up সহজ হয় — তোমার নিজের closing-check নীতিটাই group-এ সবার সামনে দেখা যায়।"
+   },
+   {
+    "title": "Practice",
+    "text": "List পাঠানোর আগে একবার পড়ো: প্রতিটা কাজের পাশে দায়িত্বের নাম আছে তো? না থাকলে সেটাই আজকের ফাঁক।"
    }
   ]
  },
@@ -309,13 +333,35 @@
    "date": "2027-01-01",
    "title": "Off-এর দিনে এক লাইনের plan",
    "text": "উদাহরণ: 21 Dec GM update-এর সিদ্ধান্ত খোলা ছিল বলে কাজটা 17:24-এ গিয়ে পড়েছিল। Analysis: খোলা সিদ্ধান্ত মাথায় ঘোরে, off-এর দিনেও। Practice: আজ সন্ধ্যায় শনিবারের প্রথম কাজটা diary-তে এক লাইনে লিখো, তারপর আর plan ভেবো না।"
+  },
+  {
+   "id": "first-duty-clear-list",
+   "date": "2027-01-02",
+   "title": "কথা কম, list পরিষ্কার",
+   "text": "উদাহরণ: 31 Dec রাতে greeting টা তুমি নিজে ছোট করে দুই sentence করলে — \"সবাইকে নতুন বছরের শুভেচ্ছা। সবার জন্য শুভকামনা থাকলো।\" পরদিন বললে maintenance কাজের list বৃহস্পতিবার/শুক্রবার সকালে group-এ দিতে হবে। Analysis: দুই জায়গাতেই তুমি নিজে থেকে অপ্রয়োজনীয় কথা কেটে মূল কথাটা রেখেছো — এটাই team-এর কাছে professional লাগে। Practice: আজ briefing-এ তিন লাইনের বেশি না; maintenance list-এ প্রতিটা কাজের পাশে দায়িত্বের নাম, শেষে closing check-এর এক লাইন।"
   }
  ],
  "todayTasks": [
   {
-   "time": "সন্ধ্যা",
-   "text": "শনিবারের প্রথম কাজ diary-তে এক লাইনে — সকালে ভাবতে হবে না।"
+   "time": "08:00",
+   "text": "Diary-তে top 3 + GM update: হ্যাঁ/না সিদ্ধান্ত। Team briefing-এ নতুন বছরের এক লাইন, তার বেশি না।"
+  },
+  {
+   "time": "09:00",
+   "text": "★ Maintenance list final করে group-এ দাও — কাজ + দায়িত্বের নাম, শেষে \"কাজ শেষ হলে group-এ জানাবেন।\""
+  },
+  {
+   "time": "11:00",
+   "text": "Lab-এর পরের area গোছানোর আগে before picture — development report-এর প্রমাণ।"
+  },
+  {
+   "time": "14:00",
+   "text": "Closing check এক round-এ: blower ampere log, whiteboard, maintenance কাজের অগ্রগতি।"
+  },
+  {
+   "time": "16:30",
+   "text": "Diary-তে কালকের প্রথম কাজ এক লাইনে, desk গুছিয়ে বের হও।"
   }
  ],
- "dateLabel": "Friday, 1 January 2027"
+ "dateLabel": "Saturday, 2 January 2027"
 }
